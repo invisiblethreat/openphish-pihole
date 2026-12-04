@@ -17426,3 +17426,9 @@ forward
   - Total Entries: 64454
   - Adding: 236
 
+### 2026-12-04 12:37:01.903271+00:00 Changelog
+
+  - Total Entries: 64534
+  - Adding: 279
+  - Expired: 199
+
