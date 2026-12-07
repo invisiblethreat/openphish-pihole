@@ -1296,8 +1296,8 @@
     },
     "0x9bc-djc-3plm-6ayiu-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "0xaihub.pages.dev": {
         "first_seen": 1789126622.755075,
@@ -1443,6 +1443,11 @@
         "first_seen": 1781102222.685205,
         "last_seen": 1781145422.007375,
         "observations": 2
+    },
+    "105655999.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "105666555.com": {
         "first_seen": 1796517422.39522,
@@ -1721,8 +1726,8 @@
     },
     "121ae2.rialona.at": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "121dax.senes.at": {
         "first_seen": 1785584222.41663,
@@ -2774,19 +2779,9 @@
         "last_seen": 1780972622.367944,
         "observations": 1
     },
-    "17105.xyz": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "17106.xyz": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
-        "observations": 1
-    },
-    "17110.xyz": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "17198.xyz": {
@@ -3817,11 +3812,6 @@
     "1df173.icefactory.cl": {
         "first_seen": 1786491422.759307,
         "last_seen": 1786491422.759307,
-        "observations": 1
-    },
-    "1dmaisluzawww.site": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "1dumwbbed7.m7-event.com": {
@@ -5664,11 +5654,6 @@
         "last_seen": 1782689822.25683,
         "observations": 2
     },
-    "26l5-mgd0-4s1q.tri-le-mtek-com-s-account.workers.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "2702735.cc": {
         "first_seen": 1793446622.316325,
         "last_seen": 1793446622.316325,
@@ -5713,11 +5698,6 @@
         "first_seen": 1790379422.523899,
         "last_seen": 1790422621.902255,
         "observations": 2
-    },
-    "27842636365.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "279c15.icefactory.cl": {
         "first_seen": 1786707422.89295,
@@ -12351,8 +12331,8 @@
     },
     "5tn75-epk-af9g-46t62-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "5to-2ry4p5-7v5am-qon0-4jje.pages.dev": {
         "first_seen": 1793057822.264805,
@@ -15164,11 +15144,6 @@
         "last_seen": 1788392222.467276,
         "observations": 1
     },
-    "789greeting.com": {
-        "first_seen": 1771173421.963846,
-        "last_seen": 1780929422.064448,
-        "observations": 7
-    },
     "78b687.pages.dev": {
         "first_seen": 1784720222.70596,
         "last_seen": 1784763423.084232,
@@ -16269,6 +16244,11 @@
         "last_seen": 1794616621.896748,
         "observations": 2
     },
+    "808.top-qwe123-asd456-zxc789.365655.top": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "808.top-qwe123-asd456-zxc789.365664.top": {
         "first_seen": 1794573421.990178,
         "last_seen": 1794573421.990178,
@@ -16452,6 +16432,16 @@
     "830fa-xjsp-l9g2q-yxexu-qf055r.pages.dev": {
         "first_seen": 1785238622.701168,
         "last_seen": 1785238622.701168,
+        "observations": 1
+    },
+    "8312211422245222224552245596.biz": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "8312211422245222224552245597.biz": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "832432.icefactory.cl": {
@@ -16877,11 +16867,6 @@
     "876fdd.icefactory.cl": {
         "first_seen": 1786664222.280209,
         "last_seen": 1786664222.280209,
-        "observations": 1
-    },
-    "876sytemverapcostchid.wasmer.app": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "876v786v.pages.dev": {
@@ -18869,11 +18854,6 @@
         "last_seen": 1793273821.990392,
         "observations": 1
     },
-    "938673888.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "939872.xyz": {
         "first_seen": 1791761821.845364,
         "last_seen": 1791761821.845364,
@@ -19566,8 +19546,8 @@
     },
     "9edvi-ngm-qmp1-rgi37-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "9ei16-gfh-6mk0-5dfcz-08-11-2026-aa.pages.dev": {
         "first_seen": 1795869422.046527,
@@ -19826,8 +19806,8 @@
     },
     "9lxnw-yec-0q3k-xsdyr-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "9m209-7xv-kdeq-m29od-02122026-aa.pages.dev": {
         "first_seen": 1796301422.350674,
@@ -21436,8 +21416,8 @@
     },
     "abhijitroy893.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "abhila45.github.io": {
         "first_seen": 1788651422.04132,
@@ -21591,8 +21571,8 @@
     },
     "aboo-facebook.blogspot.com": {
         "first_seen": 1764563822.416845,
-        "last_seen": 1785325021.82369,
-        "observations": 10
+        "last_seen": 1796603822.163553,
+        "observations": 11
     },
     "about-blank-b9l.pages.dev": {
         "first_seen": 1793623021.957558,
@@ -21806,8 +21786,8 @@
     },
     "acceder-ahora-anular.lxi.be": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "accepted-lime-odw5xh6e-dpk7y3dsrvmv.edgeone.app": {
         "first_seen": 1781447822.501686,
@@ -24854,6 +24834,11 @@
         "last_seen": 1781912221.836776,
         "observations": 2
     },
+    "affirmation-resilience-497e.s3391.workers.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "affluent-copperhead-db9ec0.instawp.site": {
         "first_seen": 1786793822.554205,
         "last_seen": 1786793822.554205,
@@ -25788,11 +25773,6 @@
         "first_seen": 1796085422.28233,
         "last_seen": 1796085422.28233,
         "observations": 1
-    },
-    "airbnb-clone-theta-ruddy.vercel.app": {
-        "first_seen": 1779590222.553456,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "airbnb-clone-with-dotnet-server.vercel.app": {
         "first_seen": 1788781022.783733,
@@ -26789,6 +26769,11 @@
         "last_seen": 1785195422.292232,
         "observations": 1
     },
+    "aktifkann-paylater.bvv.my.id": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "aktifkann-payylaterr4.resmi-kaz.my.id": {
         "first_seen": 1781523422.125964,
         "last_seen": 1781566622.27829,
@@ -26968,11 +26953,6 @@
         "first_seen": 1783424222.676688,
         "last_seen": 1783424222.676688,
         "observations": 1
-    },
-    "aktty-pnjam.dft-tar.my.id": {
-        "first_seen": 1779633421.767611,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "akttyx-dnxfccily.pylterr-idxx.biz.id": {
         "first_seen": 1783208222.732721,
@@ -27999,11 +27979,6 @@
         "last_seen": 1794573421.990178,
         "observations": 1
     },
-    "allegrolokalnie.rezerwacja7692.sbs": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "allegrolokalnie.ukupteraz.shop": {
         "first_seen": 1795739821.84691,
         "last_seen": 1795739821.84691,
@@ -28456,8 +28431,8 @@
     },
     "amaaaannnnn.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "amaarahmed806-rgb.github.io": {
         "first_seen": 1783337822.670584,
@@ -28754,11 +28729,6 @@
         "last_seen": 1795480622.411935,
         "observations": 2
     },
-    "amazon-clone-umber-three.vercel.app": {
-        "first_seen": 1775270222.36765,
-        "last_seen": 1780929422.064448,
-        "observations": 4
-    },
     "amazon-clone-web-zohaib-memons-projects.vercel.app": {
         "first_seen": 1796171821.970574,
         "last_seen": 1796171821.970574,
@@ -28772,6 +28742,11 @@
     "amazon-clone-weld-pi.vercel.app": {
         "first_seen": 1785195422.292232,
         "last_seen": 1785195422.292232,
+        "observations": 1
+    },
+    "amazon-clone07.netlify.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "amazon-clone1546.netlify.app": {
@@ -30364,11 +30339,6 @@
         "last_seen": 1781782622.664208,
         "observations": 1
     },
-    "antoinettegaudin.info": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "antonetegailofficial.blogspot.com": {
         "first_seen": 1785152222.711995,
         "last_seen": 1785152222.711995,
@@ -30606,8 +30576,8 @@
     },
     "apekshyapuri.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "apenasate-hoje2026.cfd": {
         "first_seen": 1793403422.580368,
@@ -31639,11 +31609,6 @@
         "last_seen": 1790854622.78858,
         "observations": 1
     },
-    "app.phanpay.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "app.qpointsurvey.com": {
         "first_seen": 1728614222.255243,
         "last_seen": 1788003421.906965,
@@ -32656,8 +32621,8 @@
     },
     "apps-suiitecdn.systeme.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "apps-suitecdn.systeme.io": {
         "first_seen": 1796517422.39522,
@@ -33126,23 +33091,23 @@
     },
     "ar3it-19.alanachampagne614336gw2bt4xa.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ar3it-2.alanachampagne614336gw2bt4xa.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ar3it-20.alanachampagne614336gw2bt4xa.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ar3it-5.alanachampagne614336gw2bt4xa.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ar9u0a-hume-7e6lb3-t9plv.pages.dev": {
         "first_seen": 1791977821.809393,
@@ -33344,6 +33309,11 @@
         "last_seen": 1796344622.353392,
         "observations": 1
     },
+    "aramex.qm-track-au.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "aramex.qn-track-au.com": {
         "first_seen": 1796560622.292787,
         "last_seen": 1796560622.292787,
@@ -33372,6 +33342,11 @@
     "aramex.qv-track-au.com": {
         "first_seen": 1796474222.102007,
         "last_seen": 1796474222.102007,
+        "observations": 1
+    },
+    "aramex.qx-track-au.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "aramex.qy-track-au.com": {
@@ -34429,11 +34404,6 @@
         "last_seen": 1795221422.618531,
         "observations": 1
     },
-    "asia.coinbaseinv.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "asianmomo.us": {
         "first_seen": 1782517021.841545,
         "last_seen": 1782517021.841545,
@@ -34478,6 +34448,11 @@
         "first_seen": 1786966622.307746,
         "last_seen": 1787009822.225999,
         "observations": 2
+    },
+    "asigmaserver.github.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "asim-24.github.io": {
         "first_seen": 1787744222.331333,
@@ -34752,6 +34727,11 @@
     "asterion-helios-5627.s2506086.workers.dev": {
         "first_seen": 1795135022.386451,
         "last_seen": 1795135022.386451,
+        "observations": 1
+    },
+    "asterion-legacy-ed8f.s2506085.workers.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "asterion-nimbus-925b.s2506086.workers.dev": {
@@ -36006,8 +35986,8 @@
     },
     "auramarbeachresort.hoteltodoincluido.org": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "auraskypool.shop": {
         "first_seen": 1784245022.104176,
@@ -36611,8 +36591,8 @@
     },
     "auth-secure.me": {
         "first_seen": 1748961422.755823,
-        "last_seen": 1796215022.077872,
-        "observations": 54
+        "last_seen": 1796603822.163553,
+        "observations": 55
     },
     "auth-spectrum-net-login-webmail.framer.website": {
         "first_seen": 1783078622.46857,
@@ -36806,8 +36786,8 @@
     },
     "authentication.ms": {
         "first_seen": 1747967822.791098,
-        "last_seen": 1796258222.5202,
-        "observations": 153
+        "last_seen": 1796603822.163553,
+        "observations": 154
     },
     "authenticdegree.com": {
         "first_seen": 1796474222.102007,
@@ -37519,11 +37499,6 @@
         "last_seen": 1791977821.809393,
         "observations": 1
     },
-    "ayaankhan224.github.io": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "ayaankumar08260-hue.github.io": {
         "first_seen": 1784331421.928401,
         "last_seen": 1785541022.496626,
@@ -37706,8 +37681,8 @@
     },
     "ayz97-bfy-hqmf-f9flm-21-11-2026-aa.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "az1161.craftum.io": {
         "first_seen": 1791891422.277647,
@@ -38859,6 +38834,11 @@
         "last_seen": 1795955822.118803,
         "observations": 1
     },
+    "backloggd.624679.shop": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "backofamerican.digital": {
         "first_seen": 1784763423.084232,
         "last_seen": 1784763423.084232,
@@ -39004,11 +38984,6 @@
         "last_seen": 1781275022.361121,
         "observations": 1
     },
-    "bafkreiackahjsbfnc2ncov3pef52rrtqs5i2bdmfpm4ranevpvg6d34u64.ipfs.dweb.link": {
-        "first_seen": 1778899022.248818,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "bafkreiaenyir64abobtgzd7mbnm7pkdtm7h4afuwimopl6cqf7gfhyca6a.ipfs.dweb.link": {
         "first_seen": 1784288222.113868,
         "last_seen": 1784288222.113868,
@@ -39049,11 +39024,6 @@
         "last_seen": 1781102222.685205,
         "observations": 1
     },
-    "bafkreiarebs6fzk2fdl7nwihhbwejvw5pwuhytyqvpy7375stgw6m32haa.ipfs.dweb.link": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "bafkreiaw5zz7ftxoid5jnlmoualalwrocb2bhg6por72ovfzstgkecdmre.ipfs.dweb.link": {
         "first_seen": 1785065822.404789,
         "last_seen": 1785065822.404789,
@@ -39092,16 +39062,6 @@
     "bafkreibh53t73kz5qwnmfjieva3j3ksdhbltthzlpjys33iws3uryri3vy.ipfs.dweb.link": {
         "first_seen": 1781275022.361121,
         "last_seen": 1781275022.361121,
-        "observations": 1
-    },
-    "bafkreibhsdme4xafylyd264qskjwlrmuabh4egs3kyznjgaitzniuwwytm.ipfs.dweb.link": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "bafkreibhsdme4xafylyd264qskjwlrmuabh4egs3kyznjgaitzniuwwytm.ipfs.nftstorage.link": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "bafkreibx5jeu2wc5qip4ha4ksuyrjmg3hpdy6zrd4cfgycjyx4d2qddkrm.ipfs.dweb.link": {
@@ -39194,20 +39154,10 @@
         "last_seen": 1783683422.076984,
         "observations": 1
     },
-    "bafkreictvr4yo2a5r3y4i6dsfyg5b5qvfmxztsykx2xcwgfw5ikb6zvdau.ipfs.dweb.link": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "bafkreicvnlj7kaxjwusvx4qfwuanpnvpa5242uvakqze47avqlt2odjmra.ipfs.dweb.link": {
         "first_seen": 1783726622.316342,
         "last_seen": 1783726622.316342,
         "observations": 1
-    },
-    "bafkreicwavswq5o6zqdqq5kao6qpkb7bsq3lb7qraovbaah6646q3c75ee.ipfs.dweb.link": {
-        "first_seen": 1778812621.835895,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "bafkreicxp2hbvp2pgwq7b4t6tl4xc2ip6lepycm4b7hrff5lgpiotnzrdq.ipfs.dweb.link": {
         "first_seen": 1787441822.118411,
@@ -39429,16 +39379,6 @@
         "last_seen": 1784072222.500436,
         "observations": 1
     },
-    "bafkreiga6px3lueaki24tsx4oi7kdavctjkxpiobmcqllnr2duqahghtoa.ipfs.dweb.link": {
-        "first_seen": 1778899022.248818,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
-    "bafkreigdm2txbgx2janmzdmdnezvdfa7i5kiajzltxpx7tj5nvjxikqvhq.ipfs.dweb.link": {
-        "first_seen": 1778942221.735322,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "bafkreignj3o5ufkhqhanljsdg3pgcood6v4ot6jw7dwjcezaj6qyxxbl3m.ipfs.dweb.link": {
         "first_seen": 1778899022.248818,
         "last_seen": 1780972622.367944,
@@ -39553,11 +39493,6 @@
         "first_seen": 1781447822.501686,
         "last_seen": 1782862622.577222,
         "observations": 4
-    },
-    "bafybeicaewgymopbegfhghz7q4fn2fiv7w23w3m5z4vwrxcilbbhcyxgue.ipfs.dweb.link": {
-        "first_seen": 1779417421.954678,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "bafybeicktlze5dqdqm3teumr5roddw3rehhjg7pl7yanrvd53yx26v5244.ipfs.dweb.link": {
         "first_seen": 1781609822.176351,
@@ -39691,8 +39626,8 @@
     },
     "baikadideepthika-crypto.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "bak-center.com": {
         "first_seen": 1795696622.367481,
@@ -40206,8 +40141,8 @@
     },
     "basar-saint-ave.fr": {
         "first_seen": 1793446622.316325,
-        "last_seen": 1796560622.292787,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "base-apps-extensions.framer.website": {
         "first_seen": 1790725022.589183,
@@ -40373,11 +40308,6 @@
         "first_seen": 1787225821.748231,
         "last_seen": 1787225821.748231,
         "observations": 1
-    },
-    "batalkanpembayarandisini.apexe.biz.id": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
-        "observations": 3
     },
     "batemansbayholidayparkhostel.hostel.town": {
         "first_seen": 1784288222.113868,
@@ -41033,11 +40963,6 @@
         "first_seen": 1782430622.436987,
         "last_seen": 1782430622.436987,
         "observations": 1
-    },
-    "bdovipqi.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "bdoviwp.cc": {
         "first_seen": 1782344222.539849,
@@ -41748,11 +41673,6 @@
         "first_seen": 1789817822.723039,
         "last_seen": 1789861022.531052,
         "observations": 2
-    },
-    "ben-ammar-ahmed.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "benaqrix-biz-plamvureta-c7x5dy82.pages.dev": {
         "first_seen": 1785238622.701168,
@@ -42621,8 +42541,8 @@
     },
     "bet365bonus.it": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "bet365casinonz-com.pages.dev": {
         "first_seen": 1782905821.80889,
@@ -44219,6 +44139,11 @@
         "last_seen": 1795653422.59328,
         "observations": 4
     },
+    "binance-psi-eosin.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "binance-red-packet.vercel.app": {
         "first_seen": 1774579021.987595,
         "last_seen": 1795653422.59328,
@@ -44237,6 +44162,11 @@
     "binance-signal-bot.pages.dev": {
         "first_seen": 1786275421.917391,
         "last_seen": 1786275421.917391,
+        "observations": 1
+    },
+    "binance-square-portal.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "binance-trading-bot-36q.pages.dev": {
@@ -44493,11 +44423,6 @@
         "first_seen": 1795091822.314186,
         "last_seen": 1795091822.314186,
         "observations": 1
-    },
-    "bitmartwlogin.webflow.io": {
-        "first_seen": 1779590222.553456,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "bitmmaertlogin.webflow.io": {
         "first_seen": 1792193822.167293,
@@ -44814,6 +44739,11 @@
         "last_seen": 1785713822.345371,
         "observations": 1
     },
+    "blackfridayenalu.netlify.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "blackhatdog.github.io": {
         "first_seen": 1786837022.636562,
         "last_seen": 1786837022.636562,
@@ -44843,11 +44773,6 @@
         "first_seen": 1779590222.553456,
         "last_seen": 1781102222.685205,
         "observations": 2
-    },
-    "blackwater.hostel.town": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "blackyselva.github.io": {
         "first_seen": 1794962222.398528,
@@ -46339,11 +46264,6 @@
         "last_seen": 1787917022.553977,
         "observations": 1
     },
-    "booking-clone-app.vercel.app": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
-        "observations": 3
-    },
     "booking-clone-nextjs.netlify.app": {
         "first_seen": 1793101022.697456,
         "last_seen": 1793101022.697456,
@@ -47251,8 +47171,8 @@
     },
     "brainy-advantage-365597.framer.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "brainy-core-176300.framer.app": {
         "first_seen": 1781444935.465703,
@@ -47527,6 +47447,11 @@
     "brelvask-bizz-plondrix-trumvast.pages.dev": {
         "first_seen": 1796387821.903271,
         "last_seen": 1796387821.903271,
+        "observations": 1
+    },
+    "brelvask-bizz-skandul-tromvex.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "brelvost-biz-glanvund-trumqesh.pages.dev": {
@@ -47809,6 +47734,11 @@
         "last_seen": 1791243422.426459,
         "observations": 2
     },
+    "bridge-trezo-cdnn.onrender.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "bridge-trezor.plasmic.run": {
         "first_seen": 1782646622.31968,
         "last_seen": 1782646622.31968,
@@ -48001,8 +47931,8 @@
     },
     "briopl.cc": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "brise-bet365.com.cn": {
         "first_seen": 1785281822.923578,
@@ -49759,6 +49689,11 @@
         "last_seen": 1782905821.80889,
         "observations": 1
     },
+    "bybitloginnn.gitbook.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "bybitr.top": {
         "first_seen": 1796474222.102007,
         "last_seen": 1796517422.39522,
@@ -50021,8 +49956,8 @@
     },
     "c1.intv.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "c123c73cdc294004-endpoint-h5dfhcg0g6hza8dj.z02.azurefd.net": {
         "first_seen": 1788694622.502096,
@@ -50916,8 +50851,8 @@
     },
     "campina-campange.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "campoequipment.vercel.app": {
         "first_seen": 1787917022.553977,
@@ -51212,11 +51147,6 @@
     "capitalonebank.vercel.app": {
         "first_seen": 1793666222.107959,
         "last_seen": 1793666222.107959,
-        "observations": 1
-    },
-    "capitana.co.il": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "capitone.ryshx.com": {
@@ -52746,8 +52676,8 @@
     },
     "certyis.help": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "cerulean-cobbler-2999e3.netlify.app": {
         "first_seen": 1788133022.093186,
@@ -53686,13 +53616,13 @@
     },
     "checkpoins-16.coralbraswell614340gwzj3xpn-899.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "checkpoins-8.evonnemoss614337gwsswx5l.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "checkpoint--6a47cf36b5aec66b91570fd1--6a47d65e54170d574d74b93d.base44.app": {
         "first_seen": 1783424222.676688,
@@ -54624,16 +54554,6 @@
         "last_seen": 1794227822.107115,
         "observations": 2
     },
-    "claim-alert-esl.cfd": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "claim-alert-esl.sbs": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "claim-hadiah.nexss.web.id": {
         "first_seen": 1783640222.124425,
         "last_seen": 1783640222.124425,
@@ -54741,18 +54661,8 @@
     },
     "claimrobux100kfree.blogspot.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
-    },
-    "claims-fraud-esl-org.cfd": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "claims-fraud-esl-org.sbs": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "claims-reports-esl-org.cfd": {
         "first_seen": 1787830621.855187,
@@ -54833,11 +54743,6 @@
         "first_seen": 1751596622.754275,
         "last_seen": 1783985822.216463,
         "observations": 9
-    },
-    "classy-bet365.com.cn": {
-        "first_seen": 1779460622.654924,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "classy-creponne-96db5c.netlify.app": {
         "first_seen": 1790984221.953659,
@@ -55062,6 +54967,11 @@
     "click.amplatzgiving.info": {
         "first_seen": 1781318223.573616,
         "last_seen": 1781318223.573616,
+        "observations": 1
+    },
+    "click.carlowork.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "click.knowledesbase.info": {
@@ -56784,11 +56694,6 @@
         "last_seen": 1796474222.102007,
         "observations": 1
     },
-    "coinbase-cloned.vercel.app": {
-        "first_seen": 1779287821.8587,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "coinbase-com-wallet.vercel.app": {
         "first_seen": 1785195422.292232,
         "last_seen": 1785195422.292232,
@@ -57427,6 +57332,11 @@
     "combochip.ru": {
         "first_seen": 1782171422.755924,
         "last_seen": 1782171422.755924,
+        "observations": 1
+    },
+    "combomilano.hostel.town": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "combscustoms.com": {
@@ -58068,11 +57978,6 @@
         "first_seen": 1785886622.23846,
         "last_seen": 1785886622.23846,
         "observations": 1
-    },
-    "comfy-bet365.com.cn": {
-        "first_seen": 1779287821.8587,
-        "last_seen": 1780929422.064448,
-        "observations": 4
     },
     "comfyui.evergreenfin.ltd": {
         "first_seen": 1790725022.589183,
@@ -58734,6 +58639,16 @@
         "last_seen": 1793101022.697456,
         "observations": 1
     },
+    "confutation-evidence-3c6d.s3393.workers.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "confutation-logic-7dfe.s3393.workers.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "congrts-invite-blue-badge.surge.sh": {
         "first_seen": 1785109022.724209,
         "last_seen": 1785109022.724209,
@@ -58916,8 +58831,8 @@
     },
     "connectdappspro.live": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "connecte-access.com": {
         "first_seen": 1796387821.903271,
@@ -62751,8 +62666,8 @@
     },
     "customer-sp-opwincouresilvia.pages.dev": {
         "first_seen": 1796474222.102007,
-        "last_seen": 1796560622.292787,
-        "observations": 3
+        "last_seen": 1796603822.163553,
+        "observations": 4
     },
     "customer-sp-renata.pages.dev": {
         "first_seen": 1793623021.957558,
@@ -63226,8 +63141,8 @@
     },
     "cz-facebook.blogspot.com": {
         "first_seen": 1783769821.974496,
-        "last_seen": 1796560622.292787,
-        "observations": 6
+        "last_seen": 1796603822.163553,
+        "observations": 7
     },
     "cz-m-arcticair.con-goods.xyz": {
         "first_seen": 1781188622.764168,
@@ -64324,11 +64239,6 @@
         "last_seen": 1784806621.867627,
         "observations": 1
     },
-    "danaa-iindonesiaa.olgk.my.id": {
-        "first_seen": 1778985422.90343,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "danaa-iindonesiaa.qss.my.id": {
         "first_seen": 1788046622.275483,
         "last_seen": 1788046622.275483,
@@ -64657,11 +64567,6 @@
     "dao1-6em8.vercel.app": {
         "first_seen": 1781825822.155093,
         "last_seen": 1781869022.182883,
-        "observations": 2
-    },
-    "daodapps.netlify.app": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "dapinkuars.biz.id": {
@@ -66314,11 +66219,6 @@
         "last_seen": 1787744222.331333,
         "observations": 1
     },
-    "decentranet.live": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "dechricganoc.it.com": {
         "first_seen": 1785411422.04677,
         "last_seen": 1785411422.04677,
@@ -66402,11 +66302,6 @@
     "deepikakalikota14.github.io": {
         "first_seen": 1792453021.865162,
         "last_seen": 1792496222.397095,
-        "observations": 2
-    },
-    "deeply.kileycsz.info": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "deeprajchoudhary.github.io": {
@@ -66746,8 +66641,8 @@
     },
     "demo-bancaria-astro.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "demo-dd-login.netlify.app": {
         "first_seen": 1779892622.529312,
@@ -67554,9 +67449,19 @@
         "last_seen": 1784633822.295434,
         "observations": 1
     },
+    "dev.kucoin009.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "dev.launchpadonline.com": {
         "first_seen": 1785886622.23846,
         "last_seen": 1785886622.23846,
+        "observations": 1
+    },
+    "dev.regent-lighting.co.in": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "dev.ryjnq38.non-steam.com": {
@@ -68394,6 +68299,11 @@
         "last_seen": 1787053022.536181,
         "observations": 1
     },
+    "dhldelivery-package6829.s3.us-east-2.amazonaws.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "dhldeliverywalybill467847.s3.us-east-2.amazonaws.com": {
         "first_seen": 1782430622.436987,
         "last_seen": 1782430622.436987,
@@ -68807,6 +68717,11 @@
     "digital-content-essentials.s2503895.workers.dev": {
         "first_seen": 1792539422.506568,
         "last_seen": 1792539422.506568,
+        "observations": 1
+    },
+    "digital-leger-login.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "digital-tan-stpykahg.edgeone.dev": {
@@ -70039,11 +69954,6 @@
         "last_seen": 1795912622.019015,
         "observations": 1
     },
-    "dnnaidpayllterxn.arsenion.biz.id": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "dnspaycreat.frea.web.id": {
         "first_seen": 1782344222.539849,
         "last_seen": 1782387422.276196,
@@ -70296,8 +70206,8 @@
     },
     "docbolotov.ru": {
         "first_seen": 1795178222.431941,
-        "last_seen": 1795178222.431941,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "docexdusweb.pages.dev": {
         "first_seen": 1793925421.927194,
@@ -71247,6 +71157,36 @@
     "download.robinhooddesktopwallet.app": {
         "first_seen": 1783510622.360078,
         "last_seen": 1783510622.360078,
+        "observations": 1
+    },
+    "download.webullapp.asia": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "download.webullapp.cc": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "download.webullapp.online": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "download.webullapp.site": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "download.webullapp.store": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "download.webullapp.website": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "download.webwindos-whatsapp.com.cn": {
@@ -72257,11 +72197,6 @@
     "draw.globalevent1.my.id": {
         "first_seen": 1788953822.284179,
         "last_seen": 1796258222.5202,
-        "observations": 2
-    },
-    "draw88.net": {
-        "first_seen": 1778812621.835895,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "draxil-zomber-1e91ac-kthn-dravik.pages.dev": {
@@ -73646,8 +73581,8 @@
     },
     "e3rtgb-7.sigmundmaggie4x0909ieg9.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "e3x4x3w.pages.dev": {
         "first_seen": 1793925421.927194,
@@ -75139,6 +75074,11 @@
         "last_seen": 1783294622.235242,
         "observations": 2
     },
+    "effervescent-cassata-46f7d3.netlify.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "effervescent-frangipane-6f6c64-ng1004-2406mzr.pages.dev": {
         "first_seen": 1788305822.192494,
         "last_seen": 1788349022.471172,
@@ -75236,8 +75176,8 @@
     },
     "egh9n-ztp-bcdp-7rank-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "egisss.net": {
         "first_seen": 1784072222.500436,
@@ -76167,6 +76107,11 @@
     "en-atomic.apper.so": {
         "first_seen": 1794530222.075343,
         "last_seen": 1794530222.075343,
+        "observations": 1
+    },
+    "en-bridge-trezo-cdn.onrender.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "en-bridge-trezor.zapier.app": {
@@ -78434,19 +78379,9 @@
         "last_seen": 1796215022.077872,
         "observations": 1
     },
-    "esl-claim-alert.cfd": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "esl-claim-alert.sbs": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
-        "observations": 1
-    },
-    "esl-claim-alert.xyz": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "esl-claimalerts.xyz": {
@@ -78706,8 +78641,8 @@
     },
     "ether-connect.vercel.app": {
         "first_seen": 1795307822.734976,
-        "last_seen": 1795307822.734976,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "etherconfig.netlify.app": {
         "first_seen": 1788910622.180238,
@@ -80196,8 +80131,8 @@
     },
     "extpaypalupdatenonqs.blogspot.com": {
         "first_seen": 1788478622.645031,
-        "last_seen": 1796560622.292787,
-        "observations": 3
+        "last_seen": 1796603822.163553,
+        "observations": 4
     },
     "extra-cyan-zfxl6ma9.edgeone.app": {
         "first_seen": 1781231822.543856,
@@ -80711,8 +80646,8 @@
     },
     "f005.backblazeb2.com": {
         "first_seen": 1699547822.049564,
-        "last_seen": 1796517422.39522,
-        "observations": 181
+        "last_seen": 1796603822.163553,
+        "observations": 182
     },
     "f006.backblazeb2.com": {
         "first_seen": 1777387022.246028,
@@ -80893,11 +80828,6 @@
         "first_seen": 1787441822.118411,
         "last_seen": 1787441822.118411,
         "observations": 1
-    },
-    "f365kvip.com": {
-        "first_seen": 1779374222.766733,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "f36j9-lp0-qeosz-of4w46-dy985.pages.dev": {
         "first_seen": 1785281822.923578,
@@ -81921,8 +81851,8 @@
     },
     "facebook-landing-page-clone.vercel.app": {
         "first_seen": 1794443822.84869,
-        "last_seen": 1796560622.292787,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "facebook-liker-pro.blogspot.com": {
         "first_seen": 1784288222.113868,
@@ -81961,8 +81891,8 @@
     },
     "facebook-login-facebook.blogspot.com": {
         "first_seen": 1772469422.731711,
-        "last_seen": 1788046622.275483,
-        "observations": 6
+        "last_seen": 1796603822.163553,
+        "observations": 7
     },
     "facebook-login-help.blogspot.com": {
         "first_seen": 1782819422.549396,
@@ -83201,8 +83131,8 @@
     },
     "facebookteamhelp.blogspot.com": {
         "first_seen": 1786707422.89295,
-        "last_seen": 1795264622.541982,
-        "observations": 4
+        "last_seen": 1796603822.163553,
+        "observations": 5
     },
     "facebooktechnicalsupportnumber123.blogspot.com": {
         "first_seen": 1773887822.503521,
@@ -83434,6 +83364,11 @@
         "last_seen": 1783467422.381235,
         "observations": 3
     },
+    "faizan-yasin.github.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "fake-facebook.blogspot.com": {
         "first_seen": 1783985822.216463,
         "last_seen": 1795221422.618531,
@@ -83551,8 +83486,8 @@
     },
     "falsification-audit-a92f.s3383.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "falsification-experiment-4356.s3384.workers.dev": {
         "first_seen": 1796560622.292787,
@@ -83561,13 +83496,13 @@
     },
     "falsification-hypothesis-6381.s3384.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "falsification-trial-67ed.s3383.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "falzaro-mpt-qevluni-k6r4me83.pages.dev": {
         "first_seen": 1795091822.314186,
@@ -84969,11 +84904,6 @@
         "last_seen": 1783726622.316342,
         "observations": 1
     },
-    "fedex-mx.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "fedex-olive.vercel.app": {
         "first_seen": 1786275421.917391,
         "last_seen": 1786275421.917391,
@@ -85483,11 +85413,6 @@
         "first_seen": 1781231822.543856,
         "last_seen": 1783726622.316342,
         "observations": 3
-    },
-    "ff.ffmodpro.in": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "ff.garena.skin": {
         "first_seen": 1796042222.632368,
@@ -87869,6 +87794,16 @@
         "last_seen": 1788694622.502096,
         "observations": 4
     },
+    "fmi-cloud.my": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "fmi-device.cfd": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "fmi-recovery-ld.help": {
         "first_seen": 1789601822.717217,
         "last_seen": 1789601822.717217,
@@ -87912,6 +87847,11 @@
     "fmxa63uojh-h30h.vercel.app": {
         "first_seen": 1790984221.953659,
         "last_seen": 1790984221.953659,
+        "observations": 1
+    },
+    "fmzoe-k0g-r9am-9ndfz-12-10-2026-hh.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "fn-checker.top": {
@@ -87994,11 +87934,6 @@
         "last_seen": 1788176222.467488,
         "observations": 2
     },
-    "fnrarity.xin": {
-        "first_seen": 1779676621.931119,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "fnscan.live": {
         "first_seen": 1782992221.874369,
         "last_seen": 1782992221.874369,
@@ -88008,11 +87943,6 @@
         "first_seen": 1785109022.724209,
         "last_seen": 1785109022.724209,
         "observations": 1
-    },
-    "fnshop.vu": {
-        "first_seen": 1779287821.8587,
-        "last_seen": 1780929422.064448,
-        "observations": 3
     },
     "fnskin.pro": {
         "first_seen": 1785109022.724209,
@@ -88168,11 +88098,6 @@
         "first_seen": 1782517021.841545,
         "last_seen": 1782517021.841545,
         "observations": 1
-    },
-    "foilboardhydrofoilsurfboardelectric.vercel.app": {
-        "first_seen": 1779590222.553456,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "foit-k7v1m9-kvc4b-ciyox-tcgu.pages.dev": {
         "first_seen": 1786664222.280209,
@@ -88378,11 +88303,6 @@
         "first_seen": 1788565022.110639,
         "last_seen": 1790897822.498688,
         "observations": 3
-    },
-    "formidnxz-dnacostmer.frusciante.my.id": {
-        "first_seen": 1779374222.766733,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "forminformation.blogspot.com": {
         "first_seen": 1776177422.044346,
@@ -88974,11 +88894,6 @@
         "last_seen": 1787873822.486855,
         "observations": 2
     },
-    "fortnitezone.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "fortniti.shop": {
         "first_seen": 1787830621.855187,
         "last_seen": 1787873822.486855,
@@ -88997,11 +88912,6 @@
     "fortplay.pro": {
         "first_seen": 1787657822.691937,
         "last_seen": 1787657822.691937,
-        "observations": 1
-    },
-    "fortport.shop": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "fortpow.com": {
@@ -89123,11 +89033,6 @@
         "first_seen": 1783985822.216463,
         "last_seen": 1783985822.216463,
         "observations": 1
-    },
-    "fortunemail.vercel.app": {
-        "first_seen": 1779590222.553456,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "fortup.vip": {
         "first_seen": 1788694622.502096,
@@ -89494,11 +89399,6 @@
         "last_seen": 1784849822.637833,
         "observations": 1
     },
-    "fraud-claims-esl.sbs": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "fraud-transaction-esl-org.sbs": {
         "first_seen": 1784763423.084232,
         "last_seen": 1784763423.084232,
@@ -89556,8 +89456,8 @@
     },
     "free-5453212.webadorsite.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "free-5464113.webadorsite.com": {
         "first_seen": 1788392222.467276,
@@ -90101,17 +90001,12 @@
     },
     "frolicking-fox-af13b9.netlify.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "frolicking-truffle-d7aa3b.netlify.app": {
         "first_seen": 1786102622.427105,
         "last_seen": 1786102622.427105,
-        "observations": 1
-    },
-    "fromncostumerxid.revolusioner.web.id": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "fromtop.pages.dev": {
@@ -90646,8 +90541,8 @@
     },
     "fuzzyasteroid.xyz": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "fv-gigorder.forum": {
         "first_seen": 1780972622.367944,
@@ -91009,11 +90904,6 @@
         "last_seen": 1784677022.604286,
         "observations": 1
     },
-    "g18m.xyz": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "g19v0-nje-2ezd-60d1l-17-10-2026-aa.pages.dev": {
         "first_seen": 1795523822.346052,
         "last_seen": 1795567022.583653,
@@ -91108,11 +90998,6 @@
         "first_seen": 1792971422.56523,
         "last_seen": 1792971422.56523,
         "observations": 1
-    },
-    "g365kvip.com": {
-        "first_seen": 1779374222.766733,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "g36b.top": {
         "first_seen": 1788781022.783733,
@@ -91211,8 +91096,8 @@
     },
     "g5.lu": {
         "first_seen": 1784504221.992985,
-        "last_seen": 1796560622.292787,
-        "observations": 136
+        "last_seen": 1796603822.163553,
+        "observations": 137
     },
     "g5008-zme-ddpt-kt9wh-29-10-2026-aa.pages.dev": {
         "first_seen": 1796128622.758474,
@@ -91659,11 +91544,6 @@
         "last_seen": 1795005422.000394,
         "observations": 1
     },
-    "galeryshopee2022.blogspot.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "galicia-online.vercel.app": {
         "first_seen": 1795912622.019015,
         "last_seen": 1795955822.118803,
@@ -91771,8 +91651,8 @@
     },
     "gamini-log-login.gitbook.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "gamini-logi.weebly.com": {
         "first_seen": 1788435421.831839,
@@ -92421,8 +92301,8 @@
     },
     "gebyar-shopee41.blogspot.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "gebyar-shopee51.blogspot.com": {
         "first_seen": 1796085422.28233,
@@ -92829,6 +92709,11 @@
         "last_seen": 1782905821.80889,
         "observations": 3
     },
+    "geminilogiu-usa.gitbook.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "geminimgloginn.godaddysites.com": {
         "first_seen": 1788392222.467276,
         "last_seen": 1788392222.467276,
@@ -92841,8 +92726,8 @@
     },
     "geminixllogin.gitbook.io": {
         "first_seen": 1791416222.272745,
-        "last_seen": 1791459421.829147,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "geminixxlogen.gitbook.io": {
         "first_seen": 1794832622.176863,
@@ -94286,8 +94171,8 @@
     },
     "giimienilogin.gitbook.io": {
         "first_seen": 1790509022.165501,
-        "last_seen": 1790552222.630797,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "gijstdno.ykvwoqni.ganetjcw.feitcarj.broadridge.verifypasskey.com": {
         "first_seen": 1788824221.913879,
@@ -95566,8 +95451,8 @@
     },
     "go6739.craftum.io": {
         "first_seen": 1796474222.102007,
-        "last_seen": 1796517422.39522,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "goapp---en-uphold-us.typedream.app": {
         "first_seen": 1788521822.083654,
@@ -95877,6 +95762,11 @@
     "google-zpnoyy.onyxcaotings.com": {
         "first_seen": 1796301422.350674,
         "last_seen": 1796301422.350674,
+        "observations": 1
+    },
+    "google.nextstepweb.org": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "google.xmas1225usa.com": {
@@ -96752,6 +96642,11 @@
     "grivok-selnar-1fd82e-njygh-4ab561.pages.dev": {
         "first_seen": 1783683422.076984,
         "last_seen": 1783683422.076984,
+        "observations": 1
+    },
+    "grizint-theecex.netlify.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "grj5en-c393-6ofae-3u82hz.pages.dev": {
@@ -97689,6 +97584,11 @@
         "last_seen": 1795826222.533407,
         "observations": 1
     },
+    "gzuwh-18o-8bwl-yf3vh-12-10-2026-hh.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "gzyzlsw.com": {
         "first_seen": 1783510622.360078,
         "last_seen": 1783553822.254873,
@@ -97817,11 +97717,6 @@
     "h23r.top": {
         "first_seen": 1785627422.874766,
         "last_seen": 1785627422.874766,
-        "observations": 1
-    },
-    "h23t.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "h23u.top": {
@@ -98459,11 +98354,6 @@
         "last_seen": 1794919022.313026,
         "observations": 1
     },
-    "hadiahresmishopeeindonesia.blogspot.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "hadiahshopee-199.blogspot.com": {
         "first_seen": 1794573421.990178,
         "last_seen": 1794573421.990178,
@@ -98776,8 +98666,8 @@
     },
     "hansaagekofoed1796040710745.1430021.misitiohostgator.com": {
         "first_seen": 1796171821.970574,
-        "last_seen": 1796517422.39522,
-        "observations": 5
+        "last_seen": 1796603822.163553,
+        "observations": 6
     },
     "haoerxue.com": {
         "first_seen": 1783597021.815175,
@@ -100044,6 +99934,11 @@
         "last_seen": 1786664222.280209,
         "observations": 1
     },
+    "help-io-trezo-en.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "help-io-trezo-en.square.site": {
         "first_seen": 1784072222.500436,
         "last_seen": 1784072222.500436,
@@ -100307,6 +100202,11 @@
     "help-us-en-robinhood-login.typedream.app": {
         "first_seen": 1788737822.396673,
         "last_seen": 1788737822.396673,
+        "observations": 1
+    },
+    "help-us-public-trezzr-fixb.onrender.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "help-us-public-trezzr-io-com-cdn.typedream.app": {
@@ -102031,8 +101931,8 @@
     },
     "home--trez-io-start.pages.dev": {
         "first_seen": 1796517422.39522,
-        "last_seen": 1796560622.292787,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "home-100290.square.site": {
         "first_seen": 1782041822.017991,
@@ -102462,6 +102362,11 @@
     "homepages-bridge-us.pages.dev": {
         "first_seen": 1789731422.058481,
         "last_seen": 1789731422.058481,
+        "observations": 1
+    },
+    "homes-liives-en.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "homes-usa-trezr.pages.dev": {
@@ -103484,11 +103389,6 @@
         "last_seen": 1795178222.431941,
         "observations": 1
     },
-    "httpbjlv.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "httpmail-hot.blogspot.com": {
         "first_seen": 1789990633.563233,
         "last_seen": 1789990633.563233,
@@ -103998,11 +103898,6 @@
         "first_seen": 1794357422.73785,
         "last_seen": 1794400622.703004,
         "observations": 2
-    },
-    "hvcurrent.info": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "hvflexo.com": {
         "first_seen": 1784245022.104176,
@@ -105051,8 +104946,8 @@
     },
     "ibuypostoffices.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ic7658.craftum.io": {
         "first_seen": 1794314222.490586,
@@ -105404,11 +105299,6 @@
         "last_seen": 1782733021.880411,
         "observations": 1
     },
-    "icuwtzw.cloudaccess.host": {
-        "first_seen": 1779287821.8587,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "icy-mud-0f8137210.7.azurestaticapps.net": {
         "first_seen": 1783078622.46857,
         "last_seen": 1783078622.46857,
@@ -105546,7 +105436,12 @@
     },
     "id1003.business-manage-agency.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
+        "last_seen": 1796603822.163553,
+        "observations": 2
+    },
+    "id1004.business-manage-agency.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "id1038.media-agency-manage.com": {
@@ -105712,6 +105607,11 @@
     "id3091.business-hub-agency.com": {
         "first_seen": 1796431022.677546,
         "last_seen": 1796431022.677546,
+        "observations": 1
+    },
+    "id3112.business-hub-agency.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "id3874.com": {
@@ -106176,8 +106076,8 @@
     },
     "ifps62-4x6kjfij0-arcadawebapps2.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ifps62-58hfrz16z-arcadawebapps2.vercel.app": {
         "first_seen": 1795610222.154915,
@@ -106341,8 +106241,8 @@
     },
     "iglarchiv.de": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ignite.qpon": {
         "first_seen": 1788478622.645031,
@@ -107191,8 +107091,8 @@
     },
     "imtokendly.top": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "imtokeniee.com": {
         "first_seen": 1792323422.127437,
@@ -107657,11 +107557,6 @@
     "indodslayannzdana.sounce.biz.id": {
         "first_seen": 1784374622.073576,
         "last_seen": 1784417822.159098,
-        "observations": 2
-    },
-    "indonesiaax-dananews.fascist.biz.id": {
-        "first_seen": 1779460622.654924,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "indonesiaaxpaylterdna.cocoux.biz.id": {
@@ -108569,11 +108464,6 @@
         "last_seen": 1781447822.501686,
         "observations": 1
     },
-    "infoshopee-10.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "infoshopee-977.blogspot.com": {
         "first_seen": 1774579021.987595,
         "last_seen": 1796387821.903271,
@@ -108583,11 +108473,6 @@
         "first_seen": 1787917022.553977,
         "last_seen": 1787917022.553977,
         "observations": 1
-    },
-    "infoshopee2022.blogspot.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "infoshopee547.blogspot.com": {
         "first_seen": 1795437422.338189,
@@ -109434,11 +109319,6 @@
         "last_seen": 1784849822.637833,
         "observations": 1
     },
-    "instagram-clone-eta.vercel.app": {
-        "first_seen": 1779676621.931119,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "instagram-clone-five-delta.vercel.app": {
         "first_seen": 1790336222.449555,
         "last_seen": 1790336222.449555,
@@ -110136,13 +110016,13 @@
     },
     "instagram3.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "instagram5.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "instagram9092.github.io": {
         "first_seen": 1788478622.645031,
@@ -110401,8 +110281,8 @@
     },
     "instagramloginsignup.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "instagrammalo.blogspot.com": {
         "first_seen": 1789040221.795859,
@@ -110811,8 +110691,8 @@
     },
     "interface-instagram.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "interiorconceptoman.com": {
         "first_seen": 1783510622.360078,
@@ -110942,11 +110822,6 @@
     "intuitqbassistcenter.com": {
         "first_seen": 1786707422.89295,
         "last_seen": 1786707422.89295,
-        "observations": 1
-    },
-    "intverncertinvert.wasmer.app": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "inusual-2026importante.fwh.is": {
@@ -111098,6 +110973,11 @@
         "first_seen": 1794443822.84869,
         "last_seen": 1794487021.977808,
         "observations": 2
+    },
+    "io--trezorr.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "io--trz.pages.dev": {
         "first_seen": 1795264622.541982,
@@ -111531,8 +111411,8 @@
     },
     "iostarts-trexorscdn.systeme.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "iostarts-trexorss.framer.website": {
         "first_seen": 1793230622.207834,
@@ -112134,6 +112014,16 @@
         "last_seen": 1790811422.518949,
         "observations": 1
     },
+    "isupport-icioud.online": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
+    "isupport-icioud.site": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "isupport-lcloudshop.us": {
         "first_seen": 1782949022.657457,
         "last_seen": 1782992221.874369,
@@ -112386,8 +112276,8 @@
     },
     "itilupdates.com.au": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "itinerary-test.com": {
         "first_seen": 1788176222.467488,
@@ -114822,11 +114712,6 @@
     "javier-orbegozo.com": {
         "first_seen": 1796517422.39522,
         "last_seen": 1796517422.39522,
-        "observations": 1
-    },
-    "jawad-devpk.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "jaweriakhan6906.github.io": {
@@ -117729,11 +117614,6 @@
         "last_seen": 1784201821.868015,
         "observations": 1
     },
-    "kanhyakkushwaha.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "kanikakhurana18.github.io": {
         "first_seen": 1790638622.487755,
         "last_seen": 1790638622.487755,
@@ -117981,8 +117861,8 @@
     },
     "kaushila-magar.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "kaustubhmaniar.github.io": {
         "first_seen": 1788349022.471172,
@@ -118188,11 +118068,6 @@
         "first_seen": 1779935822.136604,
         "last_seen": 1782387422.276196,
         "observations": 2
-    },
-    "kczim.wasmer.app": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "kd-production-e4bb.up.railway.app": {
         "first_seen": 1782776222.236409,
@@ -118523,11 +118398,6 @@
         "first_seen": 1790379422.523899,
         "last_seen": 1790422621.902255,
         "observations": 2
-    },
-    "keoindia.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "keplrwallet.to": {
         "first_seen": 1781404622.358341,
@@ -119102,11 +118972,6 @@
     "kind-strategy-601626.framer.app": {
         "first_seen": 1796215022.077872,
         "last_seen": 1796215022.077872,
-        "observations": 1
-    },
-    "king-bet365.com.cn": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "king-miguel.github.io": {
@@ -120339,11 +120204,6 @@
         "last_seen": 1791891422.277647,
         "observations": 1
     },
-    "kp8990.github.io": {
-        "first_seen": 1776350222.315336,
-        "last_seen": 1780929422.064448,
-        "observations": 3
-    },
     "kpavankumar01437.github.io": {
         "first_seen": 1781188622.764168,
         "last_seen": 1781188622.764168,
@@ -121066,8 +120926,8 @@
     },
     "ktp3ze-2.innapreston544306gwtjh64s.workers.dev": {
         "first_seen": 1796042222.632368,
-        "last_seen": 1796560622.292787,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "ktp3ze-5.innapreston544306gwtjh64s.workers.dev": {
         "first_seen": 1796042222.632368,
@@ -121331,8 +121191,8 @@
     },
     "kucoim-login.gitbook.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "kucoimmlogin.webflow.io": {
         "first_seen": 1782776222.236409,
@@ -122559,11 +122419,6 @@
         "last_seen": 1795783022.031188,
         "observations": 1
     },
-    "kynticsha.shop": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "kys3l.xljxx.shop": {
         "first_seen": 1781653022.42629,
         "last_seen": 1781653022.42629,
@@ -122971,8 +122826,8 @@
     },
     "ladggre-live.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ladgr-live-auth-io.square.site": {
         "first_seen": 1788046622.275483,
@@ -123087,11 +122942,6 @@
     "lakshayxaim.github.io": {
         "first_seen": 1792280222.187306,
         "last_seen": 1792323422.127437,
-        "observations": 2
-    },
-    "lakshminarayana-241.github.io": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "lakshnyaadhikari.github.io": {
@@ -123854,6 +123704,11 @@
         "last_seen": 1796387821.903271,
         "observations": 1
     },
+    "lazkumo-zermari-mavkori.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "lazmero-davkavi-murzelo.pages.dev": {
         "first_seen": 1796215022.077872,
         "last_seen": 1796215022.077872,
@@ -124018,6 +123873,11 @@
         "first_seen": 1789947427.862614,
         "last_seen": 1789990633.563233,
         "observations": 2
+    },
+    "lcloud-maps-support.com.tr": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "lcloud-maps26.us": {
         "first_seen": 1781653022.42629,
@@ -124201,8 +124061,8 @@
     },
     "ldger-live-enq.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ldger-wllt-hrd-io.pages.dev": {
         "first_seen": 1785325021.82369,
@@ -127451,8 +127311,8 @@
     },
     "ledgrliive.weeblysite.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ledgrlive--app.pages.dev": {
         "first_seen": 1788997022.399042,
@@ -128391,8 +128251,8 @@
     },
     "lhttps-www--roblox.com": {
         "first_seen": 1794659822.646507,
-        "last_seen": 1796560622.292787,
-        "observations": 9
+        "last_seen": 1796603822.163553,
+        "observations": 10
     },
     "lhttps-www-roblox.co": {
         "first_seen": 1782301021.82934,
@@ -130864,11 +130724,6 @@
         "last_seen": 1786059422.641755,
         "observations": 1
     },
-    "login-stage.iws-action.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "login-swisspass-verifizierungdeskontos.aureolehome.ae": {
         "first_seen": 1792496222.397095,
         "last_seen": 1792496222.397095,
@@ -131238,11 +131093,6 @@
         "first_seen": 1792669022.027476,
         "last_seen": 1792669022.027476,
         "observations": 1
-    },
-    "login.securefilestorage.net": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "login.sf.tumee.com": {
         "first_seen": 1783726622.316342,
@@ -131688,6 +131538,11 @@
         "first_seen": 1789342622.449818,
         "last_seen": 1789385822.616276,
         "observations": 2
+    },
+    "loic-strate17.github.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "loiestten.top": {
         "first_seen": 1793882222.414791,
@@ -133574,11 +133429,6 @@
         "last_seen": 1789947427.862614,
         "observations": 1
     },
-    "m.365bet011.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "m.365bet277.com": {
         "first_seen": 1780929422.064448,
         "last_seen": 1786621022.361699,
@@ -133974,11 +133824,6 @@
         "last_seen": 1782776222.236409,
         "observations": 1
     },
-    "m.js44553.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "m.js7328.com": {
         "first_seen": 1782041822.017991,
         "last_seen": 1782041822.017991,
@@ -134097,6 +133942,11 @@
     "m.new-starsports.com": {
         "first_seen": 1781566622.27829,
         "last_seen": 1781566622.27829,
+        "observations": 1
+    },
+    "m.online-bet365.com.cn": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "m.padisahbet-application.com": {
@@ -134257,11 +134107,6 @@
     "m.xpjylc.top": {
         "first_seen": 1786966622.307746,
         "last_seen": 1786966622.307746,
-        "observations": 1
-    },
-    "m.xx88js.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "m.y012.vip": {
@@ -134924,6 +134769,11 @@
         "last_seen": 1794400622.703004,
         "observations": 2
     },
+    "macroxcunningpb-f0ewdtgpfmd9a5cy.z02.azurefd.net": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "macroxmusicalv2-dqd5fkbkhkbsedbz.z03.azurefd.net": {
         "first_seen": 1787355422.197005,
         "last_seen": 1787355422.197005,
@@ -135187,11 +135037,6 @@
     "magnificent-madeleine-4db4b6.netlify.app": {
         "first_seen": 1787701021.842152,
         "last_seen": 1787701021.842152,
-        "observations": 1
-    },
-    "magnitudenunmain.wasmer.app": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "magshoponline.com": {
@@ -137309,11 +137154,6 @@
         "last_seen": 1791891422.277647,
         "observations": 1
     },
-    "manazil3.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "manchesterzip--fabi-sel11.replit.app": {
         "first_seen": 1788219422.567303,
         "last_seen": 1788262622.50954,
@@ -137447,11 +137287,6 @@
     "mansi16022016.github.io": {
         "first_seen": 1796517422.39522,
         "last_seen": 1796517422.39522,
-        "observations": 1
-    },
-    "mansi2oo4.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "mansi340.github.io": {
@@ -138809,6 +138644,11 @@
         "last_seen": 1781739421.74583,
         "observations": 4
     },
+    "mavdumo-zelrani-kavkelo.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "mavellostore.shop": {
         "first_seen": 1793968622.122052,
         "last_seen": 1793968622.122052,
@@ -139937,11 +139777,6 @@
     "mee-whatsapp.com.cn": {
         "first_seen": 1782214622.457276,
         "last_seen": 1782214622.457276,
-        "observations": 1
-    },
-    "meek-bet365.com.cn": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "meenakshi-cse.github.io": {
@@ -141266,8 +141101,8 @@
     },
     "messenger-clone-phi.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "messenger-clone-pink.vercel.app": {
         "first_seen": 1782473822.423472,
@@ -141351,8 +141186,8 @@
     },
     "mestkmsloggin.gitbook.io": {
         "first_seen": 1790379422.523899,
-        "last_seen": 1790379422.523899,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "mesya4nye.gkb12-nn.ru": {
         "first_seen": 1784374622.073576,
@@ -142776,8 +142611,8 @@
     },
     "metamask-docs-ctqr7yuof-consensys-ddffed67.vercel.app": {
         "first_seen": 1794184621.99964,
-        "last_seen": 1796344622.353392,
-        "observations": 9
+        "last_seen": 1796603822.163553,
+        "observations": 10
     },
     "metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app": {
         "first_seen": 1792755422.50368,
@@ -142791,8 +142626,8 @@
     },
     "metamask-docs-git-dependabot-npmandya-5f7441-consensys-ddffed67.vercel.app": {
         "first_seen": 1795351022.255343,
-        "last_seen": 1795480622.411935,
-        "observations": 3
+        "last_seen": 1796603822.163553,
+        "observations": 4
     },
     "metamask-docs-git-dependabot-npmandya-95394d-consensys-ddffed67.vercel.app": {
         "first_seen": 1778380621.956999,
@@ -142958,6 +142793,11 @@
         "first_seen": 1790379422.523899,
         "last_seen": 1790422621.902255,
         "observations": 2
+    },
+    "metamaskeswallet.gitbook.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "metamaskextensionnn.gitbook.io": {
         "first_seen": 1785713822.345371,
@@ -145711,8 +145551,8 @@
     },
     "mmatrmssk-loggin.gitbook.io": {
         "first_seen": 1790552222.630797,
-        "last_seen": 1790595422.550867,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "mmbxcdfg.vercel.app": {
         "first_seen": 1782387422.276196,
@@ -147964,11 +147804,6 @@
         "last_seen": 1785454622.258632,
         "observations": 1
     },
-    "moveinbreeze.com": {
-        "first_seen": 1779633421.767611,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "movie-app-eta-beryl-46.vercel.app": {
         "first_seen": 1795610222.154915,
         "last_seen": 1795610222.154915,
@@ -148232,6 +148067,11 @@
     "mrenox-filda-mk3006yhn-shrr-lonvek.pages.dev": {
         "first_seen": 1783035422.669634,
         "last_seen": 1783035422.669634,
+        "observations": 1
+    },
+    "mrgreyh01.github.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "mrhacker-1110.github.io": {
@@ -148861,8 +148701,8 @@
     },
     "mteamasklogxin.gitbook.io": {
         "first_seen": 1791416222.272745,
-        "last_seen": 1792712222.425461,
-        "observations": 3
+        "last_seen": 1796603822.163553,
+        "observations": 4
     },
     "mthuc-e7o-vopm-pxv8v-10-09-2026-aa.pages.dev": {
         "first_seen": 1794184621.99964,
@@ -149514,6 +149354,11 @@
         "last_seen": 1784461021.782443,
         "observations": 1
     },
+    "muhammad-rehan-afzal.github.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "muhammad-rehan126.github.io": {
         "first_seen": 1782085022.366727,
         "last_seen": 1784590622.602543,
@@ -149631,8 +149476,8 @@
     },
     "multi-factor.link": {
         "first_seen": 1752849421.867693,
-        "last_seen": 1796301422.350674,
-        "observations": 38
+        "last_seen": 1796603822.163553,
+        "observations": 39
     },
     "multi-technology.com": {
         "first_seen": 1793273821.990392,
@@ -150328,11 +150173,6 @@
         "first_seen": 1795221422.618531,
         "last_seen": 1795221422.618531,
         "observations": 1
-    },
-    "my-bybite-authh.webflow.io": {
-        "first_seen": 1779590222.553456,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "my-callworking.ru": {
         "first_seen": 1787485022.675571,
@@ -152474,6 +152314,11 @@
         "last_seen": 1795783022.031188,
         "observations": 1
     },
+    "n5i1w-6qw-gocj-tbdut-22-11-2026-aa.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "n6b3i-dyi-ro6o-0g1a8-04-10-2026-hh.pages.dev": {
         "first_seen": 1795826222.533407,
         "last_seen": 1795826222.533407,
@@ -153209,11 +153054,6 @@
         "last_seen": 1794789421.908979,
         "observations": 2
     },
-    "navya639.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "navyaakarnam.github.io": {
         "first_seen": 1785325021.82369,
         "last_seen": 1785325021.82369,
@@ -153223,11 +153063,6 @@
         "first_seen": 1792712222.425461,
         "last_seen": 1792712222.425461,
         "observations": 1
-    },
-    "navyfederall.us": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "navyfederalsecurity.weebly.com": {
         "first_seen": 1786102622.427105,
@@ -154161,8 +153996,8 @@
     },
     "net16ct-tur-biz-maki-velo.pages.dev": {
         "first_seen": 1793317022.187131,
-        "last_seen": 1794875821.90758,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "net16ct-vaku-biz-zemi-rofi.pages.dev": {
         "first_seen": 1793144222.624373,
@@ -154396,8 +154231,8 @@
     },
     "netfix-clone.vercel.app": {
         "first_seen": 1794530222.075343,
-        "last_seen": 1796560622.292787,
-        "observations": 4
+        "last_seen": 1796603822.163553,
+        "observations": 5
     },
     "netfix.rewards-login.com": {
         "first_seen": 1783035422.669634,
@@ -154814,11 +154649,6 @@
         "last_seen": 1795307822.734976,
         "observations": 2
     },
-    "netflix-clone-wheat-three.vercel.app": {
-        "first_seen": 1773455822.566137,
-        "last_seen": 1780929422.064448,
-        "observations": 4
-    },
     "netflix-clone-xi-azure.vercel.app": {
         "first_seen": 1787917022.553977,
         "last_seen": 1788003421.906965,
@@ -155037,6 +154867,11 @@
     "netflix.coxilab.de": {
         "first_seen": 1789083422.231252,
         "last_seen": 1789083422.231252,
+        "observations": 1
+    },
+    "netflix.netflix26.workers.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "netflix.paineljota.top": {
@@ -156094,11 +155929,6 @@
         "last_seen": 1781188622.764168,
         "observations": 4
     },
-    "next13-rentbnb-clone.vercel.app": {
-        "first_seen": 1779374222.766733,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "nextgenafrica.org": {
         "first_seen": 1788349022.471172,
         "last_seen": 1788349022.471172,
@@ -156521,8 +156351,8 @@
     },
     "nightmirror.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "nihalaneesh.github.io": {
         "first_seen": 1791718621.784916,
@@ -157506,18 +157336,18 @@
     },
     "normalization-framework-5dbc.s3385.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "normalization-matrix-32de.s3386.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "normalization-process-6015.s3385.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "norquiva83.pro": {
         "first_seen": 1789601822.717217,
@@ -158688,11 +158518,6 @@
         "first_seen": 1788737822.396673,
         "last_seen": 1788737822.396673,
         "observations": 1
-    },
-    "nuevacarteradeclientes--manita121.replit.app": {
-        "first_seen": 1779633421.767611,
-        "last_seen": 1780929422.064448,
-        "observations": 3
     },
     "nuevo-pichincha.vercel.app": {
         "first_seen": 1794271021.921407,
@@ -160189,11 +160014,6 @@
         "last_seen": 1785541022.496626,
         "observations": 1
     },
-    "office365elementos.fwh.is": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "office365mail.com": {
         "first_seen": 1789645021.910087,
         "last_seen": 1789645021.910087,
@@ -161609,11 +161429,6 @@
         "last_seen": 1784504221.992985,
         "observations": 5
     },
-    "onlineratingwork.id": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "onlines-kundendiensts.com": {
         "first_seen": 1782344222.539849,
         "last_seen": 1782344222.539849,
@@ -162541,8 +162356,8 @@
     },
     "orrofunlive.pro": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "ortonhall.spahotel.guru": {
         "first_seen": 1781145422.007375,
@@ -163139,11 +162954,6 @@
         "last_seen": 1788003421.906965,
         "observations": 45
     },
-    "owa.supersaverdining.com": {
-        "first_seen": 1765557422.449266,
-        "last_seen": 1780929422.064448,
-        "observations": 3
-    },
     "owacat.vercel.app": {
         "first_seen": 1790422621.902255,
         "last_seen": 1791891422.277647,
@@ -163636,8 +163446,8 @@
     },
     "p452v-08b-la8m-j6kbo-02122026-aa.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "p46y.top": {
         "first_seen": 1788565022.110639,
@@ -163884,11 +163694,6 @@
         "last_seen": 1793273821.990392,
         "observations": 1
     },
-    "pablodaniel1779812892380.2091781.meusitehostgator.com.br": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "pablowib.github.io": {
         "first_seen": 1788824221.913879,
         "last_seen": 1788867422.309307,
@@ -164116,8 +163921,8 @@
     },
     "page--trzrlog-devs.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "page-alert.vercel.app": {
         "first_seen": 1793709422.058574,
@@ -164968,11 +164773,6 @@
         "first_seen": 1781955422.058304,
         "last_seen": 1781955422.058304,
         "observations": 1
-    },
-    "parvathinelli703-rgb.github.io": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "parvinder-prog.github.io": {
         "first_seen": 1784633822.295434,
@@ -167289,11 +167089,6 @@
         "last_seen": 1781231822.543856,
         "observations": 10
     },
-    "phldgn.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "phmacentral.info": {
         "first_seen": 1792625822.412559,
         "last_seen": 1792669022.027476,
@@ -168219,11 +168014,6 @@
         "last_seen": 1791848222.584517,
         "observations": 2
     },
-    "plan-bet365.com.cn": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "plan-whatapp.hk.cn": {
         "first_seen": 1784374622.073576,
         "last_seen": 1784417822.159098,
@@ -168476,8 +168266,8 @@
     },
     "plazapelicanosclubbeach.hoteltodoincluido.org": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "plazbrundravix-xelmorquenthis-zunqelath-nexdral.pages.dev": {
         "first_seen": 1796301422.350674,
@@ -169399,11 +169189,6 @@
         "last_seen": 1794616621.896748,
         "observations": 1
     },
-    "portal-coinsquar-com.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "portal-coinsquare.webflow.io": {
         "first_seen": 1784893022.671671,
         "last_seen": 1784893022.671671,
@@ -170013,6 +169798,11 @@
         "first_seen": 1785973022.568299,
         "last_seen": 1786016222.278185,
         "observations": 2
+    },
+    "postafile-masspat.wasmer.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "postage-ins-anti-couple.trycloudflare.com": {
         "first_seen": 1783424222.676688,
@@ -170904,6 +170694,11 @@
         "last_seen": 1784893022.671671,
         "observations": 1
     },
+    "pretty-keep-111365.framer.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "prettygirll21.pages.dev": {
         "first_seen": 1794271021.921407,
         "last_seen": 1794271021.921407,
@@ -171486,8 +171281,8 @@
     },
     "process.can1.intiveo.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "processingaccesstodocs.weebly.com": {
         "first_seen": 1785627422.874766,
@@ -171573,6 +171368,11 @@
         "first_seen": 1784374622.073576,
         "last_seen": 1784417822.159098,
         "observations": 2
+    },
+    "produbenficios.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "producefile0929299199199199992882992992.transformer43.workers.dev": {
         "first_seen": 1794832622.176863,
@@ -171908,11 +171708,6 @@
         "first_seen": 1786664222.280209,
         "last_seen": 1786664222.280209,
         "observations": 1
-    },
-    "programundianshopee11.blogspot.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "programundianshopee2021.blogspot.com": {
         "first_seen": 1781361422.14708,
@@ -172314,11 +172109,6 @@
         "last_seen": 1794400622.703004,
         "observations": 2
     },
-    "promohadiah-shopee12.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "promologin.de": {
         "first_seen": 1793403422.580368,
         "last_seen": 1793403422.580368,
@@ -172608,11 +172398,6 @@
         "first_seen": 1793666222.107959,
         "last_seen": 1795221422.618531,
         "observations": 2
-    },
-    "prteccionsgrddmcroffchtwh.iceiy.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "prtraf.github.io": {
         "first_seen": 1785541022.496626,
@@ -177056,8 +176841,8 @@
     },
     "qenfuri-mpt-vazqelo-r8x6me74.pages.dev": {
         "first_seen": 1796258222.5202,
-        "last_seen": 1796258222.5202,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "qenlavi-kxt-borfeta-r8t4dk57.pages.dev": {
         "first_seen": 1787830621.855187,
@@ -177521,8 +177306,8 @@
     },
     "qkshare.whatsappbusinesscloud.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "qkwez-s3j-dwvj-ukusl-26-10-2026-aa.pages.dev": {
         "first_seen": 1795480622.411935,
@@ -178117,6 +177902,11 @@
     "qptz6-7st-2h05-yiyir-23-10-2026-aa.pages.dev": {
         "first_seen": 1795394222.409144,
         "last_seen": 1795394222.409144,
+        "observations": 1
+    },
+    "qpzwk3.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "qq09.com": {
@@ -180396,8 +180186,8 @@
     },
     "rakshya-khadgi.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "rakunten-shop.com": {
         "first_seen": 1791113822.376457,
@@ -183954,11 +183744,6 @@
         "last_seen": 1789688222.4426,
         "observations": 1
     },
-    "rfv-internal-dev.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "rfygcy.com": {
         "first_seen": 1794011821.798036,
         "last_seen": 1794011821.798036,
@@ -184036,8 +183821,8 @@
     },
     "rhub.in": {
         "first_seen": 1791718621.784916,
-        "last_seen": 1791761821.845364,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "rhywp-2c7-c5hz-lyeky-23-11-2026-aa.pages.dev": {
         "first_seen": 1796215022.077872,
@@ -184073,11 +183858,6 @@
         "first_seen": 1790811422.518949,
         "last_seen": 1790854622.78858,
         "observations": 2
-    },
-    "riben16.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "ribnxnholdlogen.gitbook.io": {
         "first_seen": 1790336222.449555,
@@ -184416,8 +184196,8 @@
     },
     "rivaldi-21.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "rivegaming.blogspot.com": {
         "first_seen": 1793446622.316325,
@@ -185171,8 +184951,8 @@
     },
     "robiox.com.gr": {
         "first_seen": 1772815022.592643,
-        "last_seen": 1796560622.292787,
-        "observations": 58
+        "last_seen": 1796603822.163553,
+        "observations": 59
     },
     "robiox.com.ph": {
         "first_seen": 1790768222.275713,
@@ -185203,11 +184983,6 @@
         "first_seen": 1783035422.669634,
         "last_seen": 1783035422.669634,
         "observations": 1
-    },
-    "robiox.netlify.app": {
-        "first_seen": 1779676621.931119,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "robiox.top": {
         "first_seen": 1786491422.759307,
@@ -185376,8 +185151,8 @@
     },
     "roblox.com.et": {
         "first_seen": 1772599022.502008,
-        "last_seen": 1796128622.758474,
-        "observations": 46
+        "last_seen": 1796603822.163553,
+        "observations": 47
     },
     "roblox.com.ge": {
         "first_seen": 1763570222.646976,
@@ -185406,8 +185181,8 @@
     },
     "roblox.com.kz": {
         "first_seen": 1764175022.010777,
-        "last_seen": 1796560622.292787,
-        "observations": 191
+        "last_seen": 1796603822.163553,
+        "observations": 192
     },
     "roblox.com.ml": {
         "first_seen": 1760539022.315402,
@@ -185436,8 +185211,8 @@
     },
     "roblox.com.ss": {
         "first_seen": 1793446622.316325,
-        "last_seen": 1796431022.677546,
-        "observations": 22
+        "last_seen": 1796603822.163553,
+        "observations": 23
     },
     "roblox.com.sy": {
         "first_seen": 1795135022.386451,
@@ -185491,8 +185266,8 @@
     },
     "roblox.ly": {
         "first_seen": 1784590622.602543,
-        "last_seen": 1796560622.292787,
-        "observations": 65
+        "last_seen": 1796603822.163553,
+        "observations": 66
     },
     "roblox.mq": {
         "first_seen": 1763743022.62506,
@@ -185643,11 +185418,6 @@
         "first_seen": 1795135022.386451,
         "last_seen": 1795135022.386451,
         "observations": 1
-    },
-    "roblux2026.blogspot.com": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "roblx-loggin.netlify.app": {
         "first_seen": 1794746222.611405,
@@ -185937,11 +185707,6 @@
     "rogerusers.github.io": {
         "first_seen": 1784029021.942289,
         "last_seen": 1784029021.942289,
-        "observations": 1
-    },
-    "roh-it05.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "rohankamble123.github.io": {
@@ -186716,8 +186481,8 @@
     },
     "rss2.rasmes.at": {
         "first_seen": 1793882222.414791,
-        "last_seen": 1796560622.292787,
-        "observations": 5
+        "last_seen": 1796603822.163553,
+        "observations": 6
     },
     "rss2.readles.at": {
         "first_seen": 1776566222.286803,
@@ -186751,8 +186516,8 @@
     },
     "rt.peoplehello.ru": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "rt04dp-8ibu5e-w8h7-h2sbbc.pages.dev": {
         "first_seen": 1792453021.865162,
@@ -187746,8 +187511,8 @@
     },
     "s.team-zm.com": {
         "first_seen": 1793446622.316325,
-        "last_seen": 1793446622.316325,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "s.teamaf.world": {
         "first_seen": 1788392222.467276,
@@ -187891,8 +187656,8 @@
     },
     "s.teams-ef.com": {
         "first_seen": 1796431022.677546,
-        "last_seen": 1796431022.677546,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "s.teams-eg.com": {
         "first_seen": 1791416222.272745,
@@ -188101,8 +187866,8 @@
     },
     "s.teaqwt.homes": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "s.trk.sc": {
         "first_seen": 1780756622.38744,
@@ -188558,11 +188323,6 @@
         "first_seen": 1780799821.891066,
         "last_seen": 1782041822.017991,
         "observations": 2
-    },
-    "saba-fatimaa.github.io": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "sabadellherrero.sbs": {
         "first_seen": 1781869022.182883,
@@ -189319,11 +189079,6 @@
         "last_seen": 1788133022.093186,
         "observations": 1
     },
-    "samiarshad2715-tech.github.io": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "samiashraf350-png.github.io": {
         "first_seen": 1783597021.815175,
         "last_seen": 1783597021.815175,
@@ -189551,8 +189306,8 @@
     },
     "sangam941.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "sangamsaini1425-art.github.io": {
         "first_seen": 1788435421.831839,
@@ -190188,11 +189943,6 @@
         "first_seen": 1794055022.487982,
         "last_seen": 1794055022.487982,
         "observations": 1
-    },
-    "saviobrodz.github.io": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
-        "observations": 3
     },
     "savita0208.github.io": {
         "first_seen": 1789774622.722935,
@@ -191244,11 +190994,6 @@
         "last_seen": 1792669022.027476,
         "observations": 1
     },
-    "secure-datalink.org": {
-        "first_seen": 1766939822.631333,
-        "last_seen": 1780929422.064448,
-        "observations": 31
-    },
     "secure-dev.evergreenfin.ltd": {
         "first_seen": 1790681822.396781,
         "last_seen": 1790681822.396781,
@@ -192146,8 +191891,8 @@
     },
     "secured-document-authenticator.bolt.host": {
         "first_seen": 1795955822.118803,
-        "last_seen": 1796517422.39522,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "secured-online.github.io": {
         "first_seen": 1790336222.449555,
@@ -192163,11 +191908,6 @@
         "first_seen": 1784115421.961504,
         "last_seen": 1784115421.961504,
         "observations": 1
-    },
-    "securedbankfinancing.com": {
-        "first_seen": 1765730222.337539,
-        "last_seen": 1780929422.064448,
-        "observations": 3
     },
     "securedoccenter.com": {
         "first_seen": 1795869422.046527,
@@ -192326,8 +192066,8 @@
     },
     "securite-lbp.netlify.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "security-alert-landing-page--ralcarezswo.replit.app": {
         "first_seen": 1790897822.498688,
@@ -195929,6 +195669,11 @@
         "last_seen": 1785843422.435787,
         "observations": 2
     },
+    "shimmering-muffin-da06a5.netlify.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "shimmering-peony-afbdc6.netlify.app": {
         "first_seen": 1783597021.815175,
         "last_seen": 1783597021.815175,
@@ -197394,6 +197139,11 @@
         "last_seen": 1794875821.90758,
         "observations": 1
     },
+    "shopeejkt-759.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "shopeejkt-78.blogspot.com": {
         "first_seen": 1795221422.618531,
         "last_seen": 1795221422.618531,
@@ -197402,6 +197152,11 @@
     "shopeejkt-79.blogspot.com": {
         "first_seen": 1794659822.646507,
         "last_seen": 1794659822.646507,
+        "observations": 1
+    },
+    "shopeejkt-98.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "shopeejkt001.blogspot.com": {
@@ -197437,11 +197192,6 @@
     "shopeejkt3215.blogspot.com": {
         "first_seen": 1787744222.331333,
         "last_seen": 1787744222.331333,
-        "observations": 1
-    },
-    "shopeejkt337.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "shopeejkt349.blogspot.com": {
@@ -198326,8 +198076,8 @@
     },
     "si.team-lq.com": {
         "first_seen": 1796431022.677546,
-        "last_seen": 1796431022.677546,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "si.team-nw.com": {
         "first_seen": 1792539422.506568,
@@ -200551,8 +200301,8 @@
     },
     "sites.google.com": {
         "first_seen": 1699026243.701425,
-        "last_seen": 1796560622.292787,
-        "observations": 494
+        "last_seen": 1796603822.163553,
+        "observations": 495
     },
     "sitesecure2026.wuaze.com": {
         "first_seen": 1782992221.874369,
@@ -200771,8 +200521,8 @@
     },
     "skavund-biz-yulmarn-plostex.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "skenewasm.shop": {
         "first_seen": 1790033845.956127,
@@ -200851,7 +200601,12 @@
     },
     "skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
+        "last_seen": 1796603822.163553,
+        "observations": 2
+    },
+    "skoldrix-biz-bravane-plumtel.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "skolforsaljning-se-143663-8ar.pages.dev": {
@@ -202579,6 +202334,11 @@
         "last_seen": 1790811422.518949,
         "observations": 3
     },
+    "sorav-lenon-biz-helur-qevor-nd12kt12.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "soravitgranville.com": {
         "first_seen": 1795912622.019015,
         "last_seen": 1795999022.342589,
@@ -203467,11 +203227,6 @@
     "sp0ct0-forvax-biz-trenka-jemqi.pages.dev": {
         "first_seen": 1783165022.305064,
         "last_seen": 1783165022.305064,
-        "observations": 1
-    },
-    "sp0ct0-frenzo-biz-kelmar-vudri.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp0ct0-frulka-biz-plenvo-zumri.pages.dev": {
@@ -205799,16 +205554,6 @@
         "last_seen": 1781015822.221039,
         "observations": 1
     },
-    "sp10ct6-dranqor-biz-fruntex-slavrix.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-dranvik-biz-qoltex-frunax.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-dratik-biz-fraltem-plurnex.pages.dev": {
         "first_seen": 1781015822.221039,
         "last_seen": 1781015822.221039,
@@ -205824,39 +205569,14 @@
         "last_seen": 1781102222.685205,
         "observations": 1
     },
-    "sp10ct6-drunor-biz-slarnex-fratik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-druntex-biz-glarnov-frutik.pages.dev": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
         "observations": 1
     },
-    "sp10ct6-fralnix-biz-slurnor-platem.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-fraltem-biz-platik-slurnax.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-fraltex-biz-plurnik-vranor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-fralvox-biz-qortem-dranix.pages.dev": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
-        "observations": 1
-    },
-    "sp10ct6-franov-biz-qurnex-vroltor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-fratem-biz-plurnor-qolvik.pages.dev": {
@@ -205899,39 +205619,19 @@
         "last_seen": 1781015822.221039,
         "observations": 1
     },
-    "sp10ct6-glurnax-biz-vroltex-dranor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-glurnex-biz-slatik-platem.pages.dev": {
         "first_seen": 1782603421.910545,
         "last_seen": 1782646622.31968,
         "observations": 2
-    },
-    "sp10ct6-glurnex-biz-vrolor-fraltem.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "sp10ct6-glurnov-biz-slatem-vrolnik.pages.dev": {
         "first_seen": 1781015822.221039,
         "last_seen": 1781015822.221039,
         "observations": 1
     },
-    "sp10ct6-narvik-biz-plortex-franul.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-plarnex-biz-frutek-vrolix.pages.dev": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
-        "observations": 1
-    },
-    "sp10ct6-platik-biz-slurnex-vroltor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-platix-biz-glurnor-vraltex.pages.dev": {
@@ -205944,11 +205644,6 @@
         "last_seen": 1780972622.367944,
         "observations": 1
     },
-    "sp10ct6-plavtek-biz-fralnor-slunix.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-plornex-biz-fralvik-dranor.pages.dev": {
         "first_seen": 1781015822.221039,
         "last_seen": 1781015822.221039,
@@ -205959,39 +205654,14 @@
         "last_seen": 1781102222.685205,
         "observations": 1
     },
-    "sp10ct6-plurnax-biz-vratem-fralvik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-plurnex-biz-vroltor-glatik.pages.dev": {
         "first_seen": 1781361422.14708,
         "last_seen": 1781404622.358341,
         "observations": 2
     },
-    "sp10ct6-plurnik-biz-frurnax-qurnor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-plurnik-biz-frurnex-glatem.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-plurnor-biz-gluntem-fravik.pages.dev": {
         "first_seen": 1781015822.221039,
         "last_seen": 1781015822.221039,
-        "observations": 1
-    },
-    "sp10ct6-plurnor-biz-qoltem-glatik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-qarnex-biz-glurnik-slurnor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-qolnix-biz-vroltor-glantek.pages.dev": {
@@ -206034,11 +205704,6 @@
         "last_seen": 1780972622.367944,
         "observations": 1
     },
-    "sp10ct6-qurnik-biz-glatem-slornex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-qurnor-biz-glurnex-slatem.pages.dev": {
         "first_seen": 1781102222.685205,
         "last_seen": 1781102222.685205,
@@ -206054,24 +205719,9 @@
         "last_seen": 1781015822.221039,
         "observations": 1
     },
-    "sp10ct6-slornex-biz-dranvik-glurtor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-slornik-biz-platem-frurnex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-slurnex-biz-vratik-qornex.pages.dev": {
         "first_seen": 1781015822.221039,
         "last_seen": 1781015822.221039,
-        "observations": 1
-    },
-    "sp10ct6-slurnex-biz-vrolnik-glatem.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-slurnik-biz-fratem-glornex.pages.dev": {
@@ -206079,24 +205729,9 @@
         "last_seen": 1781015822.221039,
         "observations": 1
     },
-    "sp10ct6-slurnor-biz-vrolnik-glatix.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-tralnix-biz-vroltex-glarnik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-tralor-biz-glurnax-qoltem.pages.dev": {
         "first_seen": 1781102222.685205,
         "last_seen": 1781102222.685205,
-        "observations": 1
-    },
-    "sp10ct6-tranik-biz-fraltem-qurnex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-tranor-biz-vroltek-plarnix.pages.dev": {
@@ -206114,29 +205749,9 @@
         "last_seen": 1781102222.685205,
         "observations": 1
     },
-    "sp10ct6-trurnik-biz-glavtor-plunex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-trurnor-biz-qurnex-fraltem.pages.dev": {
         "first_seen": 1781059022.884152,
         "last_seen": 1781059022.884152,
-        "observations": 1
-    },
-    "sp10ct6-vorlan-biz-plortem-qurnex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-vraltex-biz-glurnor-qolvik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-vranex-biz-plurnik-slatem.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-vrolax-biz-plurnik-glurnex.pages.dev": {
@@ -206164,16 +205779,6 @@
         "last_seen": 1781015822.221039,
         "observations": 1
     },
-    "sp10ct6-vrolnix-biz-frurnor-platem.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp10ct6-vrolnor-biz-slatik-glurnex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp10ct6-vrolor-biz-glurnik-slatem.pages.dev": {
         "first_seen": 1781059022.884152,
         "last_seen": 1781059022.884152,
@@ -206182,11 +205787,6 @@
     "sp10ct6-vrolor-biz-slatem-qurnax.pages.dev": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
-        "observations": 1
-    },
-    "sp10ct6-vroltem-biz-plarnik-qurnax.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp10ct6-vroltem-biz-plurnik-fralnex.pages.dev": {
@@ -206997,6 +206597,11 @@
     "sp12ct-felsor-biz-kandik-zormak.pages.dev": {
         "first_seen": 1786145821.987956,
         "last_seen": 1786145821.987956,
+        "observations": 1
+    },
+    "sp12ct-fendor-biz-larsik-hovmel.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "sp12ct-fensel-biz-hordik-pravok.pages.dev": {
@@ -227634,6 +227239,11 @@
         "last_seen": 1795999022.342589,
         "observations": 1
     },
+    "sp5ct12-durvani-biz-b38.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "sp5ct12-durvani-biz.pages.dev": {
         "first_seen": 1796042222.632368,
         "last_seen": 1796042222.632368,
@@ -228629,6 +228239,11 @@
         "last_seen": 1796171821.970574,
         "observations": 1
     },
+    "sp5ct12-ravzelo-biz-94i.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "sp5ct12-ravzuko-biz.pages.dev": {
         "first_seen": 1796085422.28233,
         "last_seen": 1796085422.28233,
@@ -228711,8 +228326,8 @@
     },
     "sp5ct12-rulzari-biz.pages.dev": {
         "first_seen": 1796215022.077872,
-        "last_seen": 1796560622.292787,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "sp5ct12-rulzavo-biz.pages.dev": {
         "first_seen": 1796042222.632368,
@@ -229424,29 +229039,9 @@
         "last_seen": 1781318223.573616,
         "observations": 2
     },
-    "sp5ct6-fralnex-biz-dravqor-vraxtik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp5ct6-fralqax-biz-slurnor-qarnik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp5ct6-fralqor-biz-vrontek-plamnix.pages.dev": {
         "first_seen": 1780972622.367944,
         "last_seen": 1780972622.367944,
-        "observations": 1
-    },
-    "sp5ct6-framtex-biz-vrolnik-qarnor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp5ct6-framtor-biz-vrolnix-dravtek.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp5ct6-frontek-biz-slavqor-dramnix.pages.dev": {
@@ -229459,29 +229054,9 @@
         "last_seen": 1780972622.367944,
         "observations": 1
     },
-    "sp5ct6-plaqtex-biz-vralnik-qarnor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp5ct6-plaqtor-biz-fralvik-qravnex.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp5ct6-plornik-biz-travqor-vrultek.pages.dev": {
         "first_seen": 1781059022.884152,
         "last_seen": 1781059022.884152,
-        "observations": 1
-    },
-    "sp5ct6-qarnex-biz-slortor-glavnik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp5ct6-qolnix-biz-glortor-fraltek.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp5ct6-qoltor-biz-glarnor-vraltex.pages.dev": {
@@ -229509,24 +229084,9 @@
         "last_seen": 1781145422.007375,
         "observations": 1
     },
-    "sp5ct6-slavtor-biz-glarnex-plurnor.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "sp5ct6-vralqor-biz-fruntax-slarnik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sp5ct6-vraqtex-biz-plaqvor-glurnik.pages.dev": {
         "first_seen": 1781566622.27829,
         "last_seen": 1781566622.27829,
-        "observations": 1
-    },
-    "sp5ct6-vraqtor-biz-fruntax-slornik.pages.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "sp5ct6-vraxlor-biz-druntek-fralnik.pages.dev": {
@@ -230468,11 +230028,6 @@
         "first_seen": 1781102222.685205,
         "last_seen": 1781102222.685205,
         "observations": 1
-    },
-    "sportscars.if1.us": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "sportsviewlondon.com": {
         "first_seen": 1781447822.501686,
@@ -232206,13 +231761,13 @@
     },
     "standardization-architecture-c277.s3388.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "standardization-baseline-4429.s3387.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "standardization-format-c18e.s3390.workers.dev": {
         "first_seen": 1796560622.292787,
@@ -232221,7 +231776,12 @@
     },
     "standardization-process-1016.s3388.workers.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
+        "last_seen": 1796603822.163553,
+        "observations": 2
+    },
+    "standardization-terminology-6b06.s3390.workers.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "standardsecurity.co.za": {
@@ -232798,6 +232358,11 @@
         "first_seen": 1787830621.855187,
         "last_seen": 1796301422.350674,
         "observations": 3
+    },
+    "start-trzoor-io.zapier.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "start-trzr-bridges.pages.dev": {
         "first_seen": 1791070622.035066,
@@ -234194,11 +233759,6 @@
         "last_seen": 1781782622.664208,
         "observations": 1
     },
-    "store.communitysectiongame.shop": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "store.communitysectionitems.shop": {
         "first_seen": 1781782622.664208,
         "last_seen": 1781782622.664208,
@@ -235589,11 +235149,6 @@
         "last_seen": 1786232222.1772,
         "observations": 1
     },
-    "sunny-bet365.com.cn": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "sunny-vacherin-33a11a.netlify.app": {
         "first_seen": 1787441822.118411,
         "last_seen": 1788781022.783733,
@@ -236616,8 +236171,8 @@
     },
     "supportsite.help": {
         "first_seen": 1796128622.758474,
-        "last_seen": 1796431022.677546,
-        "observations": 5
+        "last_seen": 1796603822.163553,
+        "observations": 6
     },
     "supportslcloud.help": {
         "first_seen": 1785886622.23846,
@@ -237874,11 +237429,6 @@
         "last_seen": 1781059022.884152,
         "observations": 1
     },
-    "t-mobile.brfekw.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "t-mobile.btfhks.top": {
         "first_seen": 1783985822.216463,
         "last_seen": 1783985822.216463,
@@ -238149,11 +237699,6 @@
         "last_seen": 1781231822.543856,
         "observations": 2
     },
-    "t-mobile.jaioez.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "t-mobile.jbqspi.top": {
         "first_seen": 1781059022.884152,
         "last_seen": 1781059022.884152,
@@ -238212,11 +237757,6 @@
     "t-mobile.klbqst.top": {
         "first_seen": 1782041822.017991,
         "last_seen": 1782041822.017991,
-        "observations": 1
-    },
-    "t-mobile.klzjsx.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "t-mobile.kpxcia.top": {
@@ -240824,6 +240364,11 @@
         "last_seen": 1789169823.719068,
         "observations": 1
     },
+    "telstrawebmailpersonalsupports.framer.website": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "telstrawebmailre.weebly.com": {
         "first_seen": 1789169823.719068,
         "last_seen": 1789169823.719068,
@@ -241484,11 +241029,6 @@
         "last_seen": 1793014622.759935,
         "observations": 1
     },
-    "teste.atualizacao-empresas.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "teste3-hgh6fabxgvexc2fa.polandcentral-01.azurewebsites.net": {
         "first_seen": 1794011821.798036,
         "last_seen": 1794011821.798036,
@@ -241647,6 +241187,11 @@
     "tezo6-t9k-5eh-mbvj-vq1d-5dk.pages.dev": {
         "first_seen": 1793057822.264805,
         "last_seen": 1793057822.264805,
+        "observations": 1
+    },
+    "tezorlogne.gitbook.io": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "tezway.net": {
@@ -245001,8 +244546,8 @@
     },
     "tr.ee": {
         "first_seen": 1755743821.987345,
-        "last_seen": 1796560622.292787,
-        "observations": 65
+        "last_seen": 1796603822.163553,
+        "observations": 66
     },
     "tr.extrabetplatform.icu": {
         "first_seen": 1789601822.717217,
@@ -246124,6 +245669,11 @@
         "last_seen": 1786102622.427105,
         "observations": 1
     },
+    "tresr-sute.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "tresswallet.webflow.io": {
         "first_seen": 1782387422.276196,
         "last_seen": 1782387422.276196,
@@ -246822,11 +246372,6 @@
     "trezorsuite.walllet-app.com": {
         "first_seen": 1782646622.31968,
         "last_seen": 1782689822.25683,
-        "observations": 2
-    },
-    "trezorsuites-io.wasmer.app": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "trezorsuitev2.com": {
@@ -249436,8 +248981,8 @@
     },
     "u.gy": {
         "first_seen": 1790768222.275713,
-        "last_seen": 1796560622.292787,
-        "observations": 19
+        "last_seen": 1796603822.163553,
+        "observations": 20
     },
     "u.saknx.com": {
         "first_seen": 1794703021.874765,
@@ -250036,8 +249581,8 @@
     },
     "uditinani2667.github.io": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "uditrsahani-ship-it.github.io": {
         "first_seen": 1779201422.504042,
@@ -251579,11 +251124,6 @@
         "last_seen": 1785065822.404789,
         "observations": 2
     },
-    "update-billing-netflix.shekinahglory.co.zw": {
-        "first_seen": 1778639822.547374,
-        "last_seen": 1780929422.064448,
-        "observations": 4
-    },
     "update-colours--govuk-design-system-preview.netlify.app": {
         "first_seen": 1787398621.822896,
         "last_seen": 1787398621.822896,
@@ -252671,8 +252211,8 @@
     },
     "us-trezr-start.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "us-trezrsuite.pages.dev": {
         "first_seen": 1787830621.855187,
@@ -252857,6 +252397,11 @@
     "usbank-verification.webflow.io": {
         "first_seen": 1781102222.685205,
         "last_seen": 1781102222.685205,
+        "observations": 1
+    },
+    "usbank.news": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "usbank.verifyfdicbank.us.com": {
@@ -253531,8 +253076,8 @@
     },
     "uzzs5-wmk-swi2-b9cvu-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "v-ext-chase-business-complexcon.vercel.app": {
         "first_seen": 1785195422.292232,
@@ -254128,11 +253673,6 @@
         "first_seen": 1794141421.854296,
         "last_seen": 1794184621.99964,
         "observations": 2
-    },
-    "validated-box-4c63.rwqgy3zd.workers.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "validatedigitalwallet.com": {
         "first_seen": 1791329822.02107,
@@ -254881,8 +254421,8 @@
     },
     "vcixr-wor-eu5n-1pmyc-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "vconference.spahotel.guru": {
         "first_seen": 1789990633.563233,
@@ -255217,6 +254757,11 @@
     "vemlavi-zavkori-rulzumo.pages.dev": {
         "first_seen": 1796387821.903271,
         "last_seen": 1796387821.903271,
+        "observations": 1
+    },
+    "vemlori-dazmero-kavzumo.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "vemlori-mavzuko-zarkelo.pages.dev": {
@@ -256559,10 +256104,10 @@
         "last_seen": 1785195422.292232,
         "observations": 1
     },
-    "vermillion-pasca-1a78d7.netlify.app": {
-        "first_seen": 1779201422.504042,
-        "last_seen": 1780929422.064448,
-        "observations": 2
+    "vermillion-puffpuff-caab63.netlify.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "vermillion-scone-6c2d87.netlify.app": {
         "first_seen": 1793536621.976201,
@@ -258241,12 +257786,17 @@
     },
     "vmi3799558.contaboserver.net": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "vmi3806173.contaboserver.net": {
         "first_seen": 1796215022.077872,
         "last_seen": 1796215022.077872,
+        "observations": 1
+    },
+    "vmi3811004.contaboserver.net": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "vmi523165.duckdns.org": {
@@ -258693,11 +258243,6 @@
         "first_seen": 1768797422.054765,
         "last_seen": 1782344222.539849,
         "observations": 3
-    },
-    "volmyactive.shop": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "volpatocode.github.io": {
         "first_seen": 1794789421.908979,
@@ -261479,11 +261024,6 @@
         "last_seen": 1796387821.903271,
         "observations": 1
     },
-    "wdimore.offiallyy.biz.id": {
-        "first_seen": 1779374222.766733,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "wdmbe-8dl-veu0-ac6i8-07-09-2026-aa.pages.dev": {
         "first_seen": 1795437422.338189,
         "last_seen": 1795437422.338189,
@@ -261816,8 +261356,8 @@
     },
     "web-ledger-crypto-wallet--us.typedream.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "web-ledger.eng-usa.app": {
         "first_seen": 1789083422.231252,
@@ -263882,6 +263422,11 @@
     "wezevibo.duckdns.org": {
         "first_seen": 1791934622.661691,
         "last_seen": 1791934622.661691,
+        "observations": 1
+    },
+    "wf-clone.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "wf.gdmaoka.com": {
@@ -266289,11 +265834,6 @@
         "last_seen": 1781653022.42629,
         "observations": 1
     },
-    "worker-sweet-thunder-0bd5.jdl71756.workers.dev": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "worker-throbbing-cake-edea.roseober17.workers.dev": {
         "first_seen": 1791459421.829147,
         "last_seen": 1791502622.521091,
@@ -267004,6 +266544,11 @@
         "last_seen": 1784029021.942289,
         "observations": 1
     },
+    "wss-shunlile.vip": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "wswhataspp.xyz": {
         "first_seen": 1793579822.313645,
         "last_seen": 1793579822.313645,
@@ -267131,8 +266676,8 @@
     },
     "wtransfertfichier.netlify.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "wtrgert.uber.space": {
         "first_seen": 1793795822.414127,
@@ -268349,6 +267894,11 @@
         "last_seen": 1790293022.278541,
         "observations": 1
     },
+    "www.13367788.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.13368899.com": {
         "first_seen": 1793925421.927194,
         "last_seen": 1793925421.927194,
@@ -268784,20 +268334,10 @@
         "last_seen": 1784547422.32415,
         "observations": 1
     },
-    "www.17117.xyz": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.17189.xyz": {
         "first_seen": 1780929422.064448,
         "last_seen": 1780972622.367944,
         "observations": 2
-    },
-    "www.17192.xyz": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "www.17195.xyz": {
         "first_seen": 1781059022.884152,
@@ -270189,16 +269729,6 @@
         "last_seen": 1786275421.917391,
         "observations": 1
     },
-    "www.365bet833.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "www.365bet838.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.365bet933.com": {
         "first_seen": 1781102222.685205,
         "last_seen": 1781102222.685205,
@@ -270416,8 +269946,8 @@
     },
     "www.477819.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.4810k.top": {
         "first_seen": 1793579822.313645,
@@ -270486,8 +270016,8 @@
     },
     "www.5157444.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.55325.spheremama.com": {
         "first_seen": 1793579822.313645,
@@ -271419,11 +270949,6 @@
         "last_seen": 1781523422.125964,
         "observations": 3
     },
-    "www.8868kk.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.88764.xyz": {
         "first_seen": 1783165022.305064,
         "last_seen": 1783208222.732721,
@@ -271846,8 +271371,8 @@
     },
     "www.aboo-facebook.blogspot.com": {
         "first_seen": 1764563822.416845,
-        "last_seen": 1785325021.82369,
-        "observations": 8
+        "last_seen": 1796603822.163553,
+        "observations": 9
     },
     "www.about-whtsapp.cam": {
         "first_seen": 1784720222.70596,
@@ -272046,8 +271571,8 @@
     },
     "www.accounts.webuypostoffices.net": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.accountsecurityhub.vercel.app": {
         "first_seen": 1789256222.004026,
@@ -274189,6 +273714,11 @@
         "last_seen": 1785627422.874766,
         "observations": 2
     },
+    "www.auramarbeachresort.hoteltodoincluido.org": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.auroravaultgame.com": {
         "first_seen": 1786275421.917391,
         "last_seen": 1786275421.917391,
@@ -274233,11 +273763,6 @@
         "first_seen": 1789429021.757753,
         "last_seen": 1789429021.757753,
         "observations": 1
-    },
-    "www.auth-webang.xyz": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "www.auth-whats-whatapp.com.cn": {
         "first_seen": 1788262622.50954,
@@ -275137,11 +274662,6 @@
     "www.bet365sport11.com": {
         "first_seen": 1781318223.573616,
         "last_seen": 1781318223.573616,
-        "observations": 1
-    },
-    "www.bet365sport17.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.bet365win.online": {
@@ -277444,6 +276964,11 @@
         "last_seen": 1788608222.563953,
         "observations": 1
     },
+    "www.claimrobux100kfree.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.claims001-esl-org.sbs": {
         "first_seen": 1781523422.125964,
         "last_seen": 1781523422.125964,
@@ -278061,8 +277586,8 @@
     },
     "www.coinbaseupdate.weebly.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.coinbaseverify.vercel.app": {
         "first_seen": 1785109022.724209,
@@ -279094,11 +278619,6 @@
         "last_seen": 1792064222.074617,
         "observations": 1
     },
-    "www.curly-umbrella-alpha.vercel.app": {
-        "first_seen": 1778639822.547374,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "www.currently-com-fastweb-webser-srv-service-xfvdj94zboj-webserv.trustable.co.za": {
         "first_seen": 1783294622.235242,
         "last_seen": 1783294622.235242,
@@ -279196,8 +278716,8 @@
     },
     "www.cz-facebook.blogspot.com": {
         "first_seen": 1783813022.546357,
-        "last_seen": 1796560622.292787,
-        "observations": 5
+        "last_seen": 1796603822.163553,
+        "observations": 6
     },
     "www.cz157637.tw1.ru": {
         "first_seen": 1789774622.722935,
@@ -279227,11 +278747,6 @@
     "www.daftar-pemenang-shopee.blogspot.com": {
         "first_seen": 1787960222.173691,
         "last_seen": 1787960222.173691,
-        "observations": 1
-    },
-    "www.daftar-pemenang57.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.dailypresents.top": {
@@ -279389,6 +278904,11 @@
         "last_seen": 1783121822.682379,
         "observations": 1
     },
+    "www.dbet3654.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.dbo8np67.fcxgzx.com": {
         "first_seen": 1781059022.884152,
         "last_seen": 1781059022.884152,
@@ -279537,6 +279057,11 @@
     "www.demo-api.evergreenfin.ltd": {
         "first_seen": 1790725022.589183,
         "last_seen": 1790725022.589183,
+        "observations": 1
+    },
+    "www.demo-bancaria-astro.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.demo-multi-jpmorganchase.vercel.app": {
@@ -280871,8 +280396,8 @@
     },
     "www.enlacedirectointagram.blogspot.com": {
         "first_seen": 1772426222.291455,
-        "last_seen": 1794746222.611405,
-        "observations": 6
+        "last_seen": 1796603822.163553,
+        "observations": 7
     },
     "www.enlinaea.9e.cz": {
         "first_seen": 1788435421.831839,
@@ -281007,6 +280532,11 @@
     "www.eth-trz.com": {
         "first_seen": 1793925421.927194,
         "last_seen": 1793925421.927194,
+        "observations": 1
+    },
+    "www.ether-connect.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.ethltd.cc": {
@@ -281791,8 +281321,8 @@
     },
     "www.facebook-landing-page-clone.vercel.app": {
         "first_seen": 1794487021.977808,
-        "last_seen": 1796560622.292787,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "www.facebook-liker-pro.blogspot.com": {
         "first_seen": 1784331421.928401,
@@ -281831,8 +281361,8 @@
     },
     "www.facebook-login-facebook.blogspot.com": {
         "first_seen": 1769877422.788739,
-        "last_seen": 1788046622.275483,
-        "observations": 8
+        "last_seen": 1796603822.163553,
+        "observations": 9
     },
     "www.facebook-login-help.blogspot.com": {
         "first_seen": 1782819422.549396,
@@ -282316,8 +281846,8 @@
     },
     "www.facebookaccountrecovery.blogspot.com": {
         "first_seen": 1771648621.793895,
-        "last_seen": 1781480222.460374,
-        "observations": 6
+        "last_seen": 1796603822.163553,
+        "observations": 7
     },
     "www.facebookaccountsmanager.blogspot.com": {
         "first_seen": 1782689822.25683,
@@ -282776,8 +282306,8 @@
     },
     "www.facebookteamhelp.blogspot.com": {
         "first_seen": 1786750621.886422,
-        "last_seen": 1795264622.541982,
-        "observations": 5
+        "last_seen": 1796603822.163553,
+        "observations": 6
     },
     "www.facebooktechnicalsupportnumber123.blogspot.com": {
         "first_seen": 1773931022.64992,
@@ -282958,11 +282488,6 @@
         "first_seen": 1794314222.490586,
         "last_seen": 1794314222.490586,
         "observations": 1
-    },
-    "www.fb-clone-new.vercel.app": {
-        "first_seen": 1779590222.553456,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "www.fb-faceboook.blogspot.com": {
         "first_seen": 1786448222.027527,
@@ -283551,8 +283076,8 @@
     },
     "www.forminformation.blogspot.com": {
         "first_seen": 1776220622.811079,
-        "last_seen": 1794659822.646507,
-        "observations": 4
+        "last_seen": 1796603822.163553,
+        "observations": 5
     },
     "www.formularioautosias-cardif.com": {
         "first_seen": 1790465822.528676,
@@ -283766,8 +283291,8 @@
     },
     "www.free-5453212.webadorsite.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.free-5464113.webadorsite.com": {
         "first_seen": 1789213022.202924,
@@ -284197,21 +283722,6 @@
     "www.galerypemenangshopee12-12.blogspot.com": {
         "first_seen": 1795005422.000394,
         "last_seen": 1795005422.000394,
-        "observations": 1
-    },
-    "www.galeryshopee11-11.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "www.galeryshopee2022.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
-    "www.galeryshopee22.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.galiciacgu.ar": {
@@ -284894,6 +284404,11 @@
         "last_seen": 1785627422.874766,
         "observations": 2
     },
+    "www.globalfieldpremiums.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.globalonline2026.shop": {
         "first_seen": 1786621022.361699,
         "last_seen": 1786621022.361699,
@@ -285011,8 +284526,8 @@
     },
     "www.google.nextstepweb.org": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.google.xmas1225usa.com": {
         "first_seen": 1794184621.99964,
@@ -286091,8 +285606,8 @@
     },
     "www.hadiah-shopeetbk9.blogspot.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.hadiah-telkomsel95.blogspot.com": {
         "first_seen": 1795826222.533407,
@@ -286122,11 +285637,6 @@
     "www.hadiahresmi221.blogspot.com": {
         "first_seen": 1794962222.398528,
         "last_seen": 1794962222.398528,
-        "observations": 1
-    },
-    "www.hadiahresmishopeeindonesia.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.hadiahshope21.blogspot.com": {
@@ -286212,11 +285722,6 @@
     "www.hadiahshopee9088.blogspot.com": {
         "first_seen": 1795696622.367481,
         "last_seen": 1795696622.367481,
-        "observations": 1
-    },
-    "www.hadiahshopeebigsale12.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.hadiahshopeebigsale2022.blogspot.com": {
@@ -286756,8 +286261,8 @@
     },
     "www.hotmail-two.vercel.app": {
         "first_seen": 1794443822.84869,
-        "last_seen": 1794443822.84869,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.hotmails.info": {
         "first_seen": 1789515422.215889,
@@ -286858,6 +286363,11 @@
         "first_seen": 1788176222.467488,
         "last_seen": 1788219422.567303,
         "observations": 2
+    },
+    "www.hsweekly.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "www.ht1.ht.htamzoj.icu": {
         "first_seen": 1784590622.602543,
@@ -287599,6 +287109,11 @@
         "last_seen": 1787830621.855187,
         "observations": 1
     },
+    "www.info-hadiahmidyearsalee88.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.info-hadiahshopee23.blogspot.com": {
         "first_seen": 1787960222.173691,
         "last_seen": 1787960222.173691,
@@ -288029,11 +287544,6 @@
         "last_seen": 1794616621.896748,
         "observations": 1
     },
-    "www.infoshopee-10.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.infoshopee-1111.blogspot.com": {
         "first_seen": 1787960222.173691,
         "last_seen": 1787960222.173691,
@@ -288047,11 +287557,6 @@
     "www.infoshopee-undian.blogspot.com": {
         "first_seen": 1787960222.173691,
         "last_seen": 1787960222.173691,
-        "observations": 1
-    },
-    "www.infoshopee2022.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.infoshopee547.blogspot.com": {
@@ -288442,11 +287947,6 @@
     "www.instagram-12.blogspot.com": {
         "first_seen": 1794616621.896748,
         "last_seen": 1795869422.046527,
-        "observations": 2
-    },
-    "www.instagram-1ogin.duckdns.org": {
-        "first_seen": 1779547022.675624,
-        "last_seen": 1780929422.064448,
         "observations": 2
     },
     "www.instagram-2-blond.vercel.app": {
@@ -288956,8 +288456,8 @@
     },
     "www.instagram-zeta.vercel.app": {
         "first_seen": 1795135022.386451,
-        "last_seen": 1795135022.386451,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.instagram.123zoeken.be": {
         "first_seen": 1784677022.604286,
@@ -288982,6 +288482,11 @@
     "www.instagram.tms.valentinrnld.com": {
         "first_seen": 1793968622.122052,
         "last_seen": 1793968622.122052,
+        "observations": 1
+    },
+    "www.instagram5.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.instagram90sedition.vercel.app": {
@@ -289168,6 +288673,11 @@
         "first_seen": 1787917022.553977,
         "last_seen": 1795567022.583653,
         "observations": 7
+    },
+    "www.instagramloginsignup.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "www.instagrammalo.blogspot.com": {
         "first_seen": 1789040221.795859,
@@ -290554,6 +290064,11 @@
         "last_seen": 1793623021.957558,
         "observations": 1
     },
+    "www.kk3399.top": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.kkmetamskmsk_login_u.godaddysites.com": {
         "first_seen": 1783208222.732721,
         "last_seen": 1783251422.330681,
@@ -290874,6 +290389,11 @@
         "last_seen": 1795869422.046527,
         "observations": 3
     },
+    "www.kucoinrewards.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.kucoinv.com": {
         "first_seen": 1788651422.04132,
         "last_seen": 1788651422.04132,
@@ -290996,8 +290516,8 @@
     },
     "www.l2w5e7r9t0y3u6i8.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.l86365.com": {
         "first_seen": 1788521822.083654,
@@ -292086,8 +291606,8 @@
     },
     "www.logininstagram.blogspot.com": {
         "first_seen": 1776911822.509535,
-        "last_seen": 1794573421.990178,
-        "observations": 5
+        "last_seen": 1796603822.163553,
+        "observations": 6
     },
     "www.loginmailorangefr.weebly.com": {
         "first_seen": 1794357422.73785,
@@ -292569,11 +292089,6 @@
         "last_seen": 1784763423.084232,
         "observations": 1
     },
-    "www.m20r.top": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.m20v.top": {
         "first_seen": 1784763423.084232,
         "last_seen": 1784763423.084232,
@@ -292888,11 +292403,6 @@
         "first_seen": 1784029021.942289,
         "last_seen": 1784029021.942289,
         "observations": 1
-    },
-    "www.masssegner-dubai-nnew24h.site": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "www.masterchefnotes.com": {
         "first_seen": 1791545822.278479,
@@ -293271,8 +292781,8 @@
     },
     "www.messenger-clone-phi.vercel.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.messenger-clone-pink.vercel.app": {
         "first_seen": 1782473822.423472,
@@ -294544,11 +294054,6 @@
         "last_seen": 1781404622.358341,
         "observations": 2
     },
-    "www.mssdold.vercel.app": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.mstteam.com": {
         "first_seen": 1790336222.449555,
         "last_seen": 1790379422.523899,
@@ -295166,8 +294671,8 @@
     },
     "www.netflix-clone-liart-six-61.vercel.app": {
         "first_seen": 1794184621.99964,
-        "last_seen": 1794227822.107115,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "www.netflix-clone-lyart-mu.vercel.app": {
         "first_seen": 1796344622.353392,
@@ -295302,6 +294807,11 @@
     "www.netflix-clone-silk-ten.vercel.app": {
         "first_seen": 1784849822.637833,
         "last_seen": 1784849822.637833,
+        "observations": 1
+    },
+    "www.netflix-clone-six-kohl-65.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.netflix-clone-six-opal.vercel.app": {
@@ -295818,11 +295328,6 @@
         "first_seen": 1778812621.835895,
         "last_seen": 1781145422.007375,
         "observations": 3
-    },
-    "www.next13-rentbnb-clone.vercel.app": {
-        "first_seen": 1779374222.766733,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "www.nextbeu.com": {
         "first_seen": 1788435421.831839,
@@ -297211,8 +296716,8 @@
     },
     "www.paypal-signin.blogspot.com": {
         "first_seen": 1774017421.934093,
-        "last_seen": 1793795822.414127,
-        "observations": 10
+        "last_seen": 1796603822.163553,
+        "observations": 11
     },
     "www.paypal-transactions.sbs": {
         "first_seen": 1791113822.376457,
@@ -297334,11 +296839,6 @@
         "last_seen": 1795264622.541982,
         "observations": 1
     },
-    "www.pemenang-shopee-22.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.pemenang-shopee-88.blogspot.com": {
         "first_seen": 1788349022.471172,
         "last_seen": 1788349022.471172,
@@ -297408,11 +296908,6 @@
         "first_seen": 1795005422.000394,
         "last_seen": 1796560622.292787,
         "observations": 2
-    },
-    "www.pemenangshopee-2022.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "www.pemenangshopee11-11.blogspot.com": {
         "first_seen": 1795005422.000394,
@@ -297616,8 +297111,8 @@
     },
     "www.pestahadiahshopeeid.blogspot.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.pestashopee-47.blogspot.com": {
         "first_seen": 1787528221.971082,
@@ -297812,6 +297307,11 @@
     "www.playmm2testing.com": {
         "first_seen": 1794962222.398528,
         "last_seen": 1794962222.398528,
+        "observations": 1
+    },
+    "www.plazapelicanosclubbeach.hoteltodoincluido.org": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.plencos.com": {
@@ -298459,11 +297959,6 @@
         "last_seen": 1786664222.280209,
         "observations": 1
     },
-    "www.programundianshopee11.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.programundianshopee2021.blogspot.com": {
         "first_seen": 1781361422.14708,
         "last_seen": 1781361422.14708,
@@ -298592,11 +298087,6 @@
     "www.promodagazine.com": {
         "first_seen": 1789558622.135349,
         "last_seen": 1789558622.135349,
-        "observations": 1
-    },
-    "www.promohadiah-shopee12.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.promohadiah-shopee486.blogspot.com": {
@@ -299359,6 +298849,11 @@
         "last_seen": 1795005422.000394,
         "observations": 1
     },
+    "www.ramadan8080.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
+    },
     "www.ramadhan-shop25.blogspot.com": {
         "first_seen": 1785713822.345371,
         "last_seen": 1785713822.345371,
@@ -299661,8 +299156,8 @@
     },
     "www.register-facebook.blogspot.com": {
         "first_seen": 1772383022.390823,
-        "last_seen": 1794573421.990178,
-        "observations": 4
+        "last_seen": 1796603822.163553,
+        "observations": 5
     },
     "www.register.webwindos-whatsapp.com.cn": {
         "first_seen": 1791675421.860572,
@@ -299708,11 +299203,6 @@
         "first_seen": 1784936222.910089,
         "last_seen": 1784936222.910089,
         "observations": 1
-    },
-    "www.reimagined-funicular-ivory.vercel.app": {
-        "first_seen": 1778639822.547374,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "www.rejekishopee23.blogspot.com": {
         "first_seen": 1788781022.783733,
@@ -300131,8 +299621,8 @@
     },
     "www.roblox.com.kz": {
         "first_seen": 1766507822.536486,
-        "last_seen": 1796560622.292787,
-        "observations": 115
+        "last_seen": 1796603822.163553,
+        "observations": 116
     },
     "www.roblox.com.ml": {
         "first_seen": 1760539022.315402,
@@ -300156,8 +299646,8 @@
     },
     "www.roblox.com.ss": {
         "first_seen": 1793101022.697456,
-        "last_seen": 1796560622.292787,
-        "observations": 63
+        "last_seen": 1796603822.163553,
+        "observations": 64
     },
     "www.roblox.com.tg": {
         "first_seen": 1790336222.449555,
@@ -300166,8 +299656,8 @@
     },
     "www.roblox.et": {
         "first_seen": 1777171022.51515,
-        "last_seen": 1796517422.39522,
-        "observations": 207
+        "last_seen": 1796603822.163553,
+        "observations": 208
     },
     "www.roblox.je": {
         "first_seen": 1792755422.50368,
@@ -300186,8 +299676,8 @@
     },
     "www.roblox.rw": {
         "first_seen": 1791286622.138641,
-        "last_seen": 1796560622.292787,
-        "observations": 72
+        "last_seen": 1796603822.163553,
+        "observations": 73
     },
     "www.roblox.ss": {
         "first_seen": 1792323422.127437,
@@ -300222,11 +299712,6 @@
     "www.robloxshares.shop": {
         "first_seen": 1782301021.82934,
         "last_seen": 1782301021.82934,
-        "observations": 1
-    },
-    "www.roblux2026.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.robustgorilla.com.k11betindia.com": {
@@ -301221,8 +300706,8 @@
     },
     "www.servxflnity435.weebly.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.sesimates01270720.vercel.app": {
         "first_seen": 1790811422.518949,
@@ -301756,8 +301241,8 @@
     },
     "www.shopee0109.blogspot.com": {
         "first_seen": 1794659822.646507,
-        "last_seen": 1794659822.646507,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.shopee0146.blogspot.com": {
         "first_seen": 1788176222.467488,
@@ -301851,8 +301336,8 @@
     },
     "www.shopee1799.blogspot.com": {
         "first_seen": 1787614622.387649,
-        "last_seen": 1794659822.646507,
-        "observations": 2
+        "last_seen": 1796603822.163553,
+        "observations": 3
     },
     "www.shopee1899.blogspot.com": {
         "first_seen": 1784720222.70596,
@@ -301941,8 +301426,8 @@
     },
     "www.shopee384.blogspot.com": {
         "first_seen": 1794875821.90758,
-        "last_seen": 1794875821.90758,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.shopee3899.blogspot.com": {
         "first_seen": 1786102622.427105,
@@ -301976,8 +301461,8 @@
     },
     "www.shopee4777.blogspot.com": {
         "first_seen": 1794659822.646507,
-        "last_seen": 1794659822.646507,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.shopee4949.blogspot.com": {
         "first_seen": 1786275421.917391,
@@ -302076,8 +301561,8 @@
     },
     "www.shopee7668.blogspot.com": {
         "first_seen": 1794659822.646507,
-        "last_seen": 1794659822.646507,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.shopee7677.blogspot.com": {
         "first_seen": 1788781022.783733,
@@ -302113,6 +301598,11 @@
         "first_seen": 1776393422.176908,
         "last_seen": 1794703021.874765,
         "observations": 3
+    },
+    "www.shopee8289.blogspot.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "www.shopee838.blogspot.com": {
         "first_seen": 1778164622.265549,
@@ -302432,11 +301922,6 @@
     "www.shopeejkt3215.blogspot.com": {
         "first_seen": 1787830621.855187,
         "last_seen": 1787830621.855187,
-        "observations": 1
-    },
-    "www.shopeejkt337.blogspot.com": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "www.shopeejkt349.blogspot.com": {
@@ -303013,6 +302498,11 @@
         "first_seen": 1786405048.129946,
         "last_seen": 1786448222.027527,
         "observations": 2
+    },
+    "www.site-bhngsgown.godaddysites.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "www.site-bqurjatch.godaddysites.com": {
         "first_seen": 1785497822.012086,
@@ -303706,8 +303196,8 @@
     },
     "www.spotify-clone-demo1.vercel.app": {
         "first_seen": 1794530222.075343,
-        "last_seen": 1794530222.075343,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.spotify-clone-dusky-iota.vercel.app": {
         "first_seen": 1784936222.910089,
@@ -303737,6 +303227,11 @@
     "www.spotify-clone-one-chi-33.vercel.app": {
         "first_seen": 1784936222.910089,
         "last_seen": 1784936222.910089,
+        "observations": 1
+    },
+    "www.spotify-clone-psi-seven-85.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.spotify-clone-psi-two.vercel.app": {
@@ -305776,18 +305271,13 @@
     },
     "www.trust-wallet-omega.vercel.app": {
         "first_seen": 1794573421.990178,
-        "last_seen": 1794573421.990178,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.trust-walletsupportsdesk.vercel.app": {
         "first_seen": 1787182622.638199,
         "last_seen": 1788521822.083654,
         "observations": 3
-    },
-    "www.trustbastion.vip": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
     },
     "www.trustbyxg.vercel.app": {
         "first_seen": 1793666222.107959,
@@ -306161,8 +305651,8 @@
     },
     "www.ucsg365.vercel.app": {
         "first_seen": 1794098221.81514,
-        "last_seen": 1796560622.292787,
-        "observations": 3
+        "last_seen": 1796603822.163553,
+        "observations": 4
     },
     "www.ueiao.top": {
         "first_seen": 1794055022.487982,
@@ -307028,6 +306518,11 @@
         "first_seen": 1794400622.703004,
         "last_seen": 1794443822.84869,
         "observations": 2
+    },
+    "www.v588.cc": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
+        "observations": 1
     },
     "www.v8000666.com": {
         "first_seen": 1787096221.798113,
@@ -308076,8 +307571,8 @@
     },
     "www.wap.amorevip.vip": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.wap.dgyuehuiwan.com": {
         "first_seen": 1791848222.584517,
@@ -308752,6 +308247,11 @@
     "www.wevbnfb.com": {
         "first_seen": 1791805022.003955,
         "last_seen": 1791805022.003955,
+        "observations": 1
+    },
+    "www.wf-clone.vercel.app": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.wf.gdmaoka.com": {
@@ -310179,11 +309679,6 @@
         "last_seen": 1794227822.107115,
         "observations": 2
     },
-    "www.xfinityweb-transform101010101.company": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
-        "observations": 1
-    },
     "www.xfinitywebmail25.weebly.com": {
         "first_seen": 1790681822.396781,
         "last_seen": 1790681822.396781,
@@ -310307,6 +309802,11 @@
     "www.xfnupdatesurveynow.weebly.com": {
         "first_seen": 1790941021.96884,
         "last_seen": 1790941021.96884,
+        "observations": 1
+    },
+    "www.xfwebmailsdss.weebly.com": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "www.xgfc6666.top": {
@@ -310458,11 +309958,6 @@
         "first_seen": 1792798622.573878,
         "last_seen": 1792798622.573878,
         "observations": 1
-    },
-    "www.xtfi231.vercel.app": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
-        "observations": 3
     },
     "www.xueey-shop.vercel.app": {
         "first_seen": 1787485022.675571,
@@ -310734,11 +310229,6 @@
         "last_seen": 1791243422.426459,
         "observations": 2
     },
-    "www.yahoo302.blogspot.com": {
-        "first_seen": 1771087022.035994,
-        "last_seen": 1780929422.064448,
-        "observations": 4
-    },
     "www.yahoologin6700.blogspot.com": {
         "first_seen": 1792409822.34892,
         "last_seen": 1792409822.34892,
@@ -310761,8 +310251,8 @@
     },
     "www.ydtrsdedert.weebly.com": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "www.ydynla8.top": {
         "first_seen": 1782344222.539849,
@@ -311492,11 +310982,6 @@
     "wwwverifamlie.blogspot.com": {
         "first_seen": 1785886622.23846,
         "last_seen": 1785886622.23846,
-        "observations": 1
-    },
-    "wwwwmgzineeluiza.online": {
-        "first_seen": 1780929422.064448,
-        "last_seen": 1780929422.064448,
         "observations": 1
     },
     "wwwyh26.vip": {
@@ -313412,11 +312897,6 @@
     "xervazo-mpt-qelmuri-r5n8qa27.pages.dev": {
         "first_seen": 1789558622.135349,
         "last_seen": 1791157021.953153,
-        "observations": 3
-    },
-    "xetyuiomnxcewat.vercel.app": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
         "observations": 3
     },
     "xevqilo-nar372816495.vercel.app": {
@@ -317546,8 +317026,8 @@
     },
     "yeqyo-aiu-g912-vr9um-05122026-hh.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "yer-123t-4iox-qeha-x6sbuy.pages.dev": {
         "first_seen": 1785109022.724209,
@@ -318006,8 +317486,8 @@
     },
     "yl345-orq-nup0-dfigl-22-11-2026-aa.pages.dev": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "yl7-yh36k-d0qqn-xj8-nem-bso9.pages.dev": {
         "first_seen": 1784115421.961504,
@@ -319676,8 +319156,8 @@
     },
     "zany-koala-755254.framer.app": {
         "first_seen": 1796560622.292787,
-        "last_seen": 1796560622.292787,
-        "observations": 1
+        "last_seen": 1796603822.163553,
+        "observations": 2
     },
     "zapaschinas.com": {
         "first_seen": 1789688222.4426,
@@ -320679,11 +320159,6 @@
         "last_seen": 1789040221.795859,
         "observations": 1
     },
-    "zentro.top": {
-        "first_seen": 1780886221.756442,
-        "last_seen": 1780929422.064448,
-        "observations": 2
-    },
     "zenvori41.pro": {
         "first_seen": 1789515422.215889,
         "last_seen": 1789515422.215889,
@@ -320722,6 +320197,11 @@
     "zermani-mpt-qelvuro-h9d5me42.pages.dev": {
         "first_seen": 1792625822.412559,
         "last_seen": 1792625822.412559,
+        "observations": 1
+    },
+    "zermari-kuzvori-lavmero.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "zermari-mavzumo-kormelo.pages.dev": {
@@ -321674,11 +321154,6 @@
         "last_seen": 1784504221.992985,
         "observations": 2
     },
-    "znlyanind-paylterxn.tiaoxsid.my.id": {
-        "first_seen": 1779719822.118713,
-        "last_seen": 1780929422.064448,
-        "observations": 3
-    },
     "znrc-8ate-upa-w8b-jr9-72zlx.pages.dev": {
         "first_seen": 1788478622.645031,
         "last_seen": 1788478622.645031,
@@ -322092,6 +321567,11 @@
     "zorfqani-mpt-xelvuno-k9x3me75.pages.dev": {
         "first_seen": 1792453021.865162,
         "last_seen": 1792453021.865162,
+        "observations": 1
+    },
+    "zorkavi-davzumo-melrani.pages.dev": {
+        "first_seen": 1796603822.163553,
+        "last_seen": 1796603822.163553,
         "observations": 1
     },
     "zorkavi-vemloro-dazmero.pages.dev": {
@@ -323158,11 +322638,6 @@
         "first_seen": 1781739421.74583,
         "last_seen": 1781739421.74583,
         "observations": 1
-    },
-    "zxdanaindonsianew.fascist.biz.id": {
-        "first_seen": 1779633421.767611,
-        "last_seen": 1780929422.064448,
-        "observations": 2
     },
     "zxfj7-1l0-cfi4-3rt5h-07-10-2026-aa.pages.dev": {
         "first_seen": 1795739821.84691,
